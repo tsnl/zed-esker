@@ -1,0 +1,4 @@
+name = "Unit"
+grammar = "unit"
+path_suffixes = ["unit"]
+line_comments = ["#"]
