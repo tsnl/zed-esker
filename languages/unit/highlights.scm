@@ -2,32 +2,23 @@
 ; Keywords
 ; ------------------------------------------------------------------
 
-"if"   @keyword.conditional
-"else" @keyword.conditional
-"pub"  @keyword
+(IfExpr__if)   @keyword.conditional
+(IfExpr__else) @keyword.conditional
+(PubKw__pub)   @keyword
 
 ; ------------------------------------------------------------------
-; Operators — structural, arithmetic, comparison, shift, unary
+; Operators
 ; ------------------------------------------------------------------
 
-"="  @operator
-"=>" @operator
-"->" @operator
-"+"  @operator
-"-"  @operator
-"*"  @operator
-"/"  @operator
-"%"  @operator
-"@"  @operator
-"!"  @operator
-"<"  @operator
-"<=" @operator
-">"  @operator
-">=" @operator
-"==" @operator
-"!=" @operator
-"<<" @operator
-">>" @operator
+(Bind__eq)           @operator
+(LambdaExpr__arrow)  @operator
+(ArrowBinary__arrow) @operator
+(DotExpr__dot)       @operator
+(AddOp)              @operator
+(MulOp)              @operator
+(CmpOp)              @operator
+(ShiftOp)            @operator
+(UnaryOp)            @operator
 
 ; ------------------------------------------------------------------
 ; Literals
@@ -63,19 +54,24 @@
 ; Punctuation — delimiters
 ; ------------------------------------------------------------------
 
-"." @punctuation.delimiter
-":" @punctuation.delimiter
-";" @punctuation.delimiter
-"," @punctuation.delimiter
+(BindDef__semi)    @punctuation.delimiter
+(LetExpr__semi)    @punctuation.delimiter
+(MetavarDef__semi) @punctuation.delimiter
+(Field__colon)     @punctuation.delimiter
+(TypeAnno__colon)  @punctuation.delimiter
+(TypedName__colon) @punctuation.delimiter
 
 ; ------------------------------------------------------------------
 ; Punctuation — brackets
 ; ------------------------------------------------------------------
 
-"(" @punctuation.bracket
-")" @punctuation.bracket
-"{" @punctuation.bracket
-"}" @punctuation.bracket
-"[" @punctuation.bracket
-"]" @punctuation.bracket
-"|" @punctuation.bracket
+(ParenExpr__lp)     @punctuation.bracket
+(ParenExpr__rp)     @punctuation.bracket
+(IfExpr__lp)        @punctuation.bracket
+(IfExpr__rp)        @punctuation.bracket
+(ArrayExpr__lb)     @punctuation.bracket
+(ArrayExpr__rb)     @punctuation.bracket
+(RecordExpr__lb)    @punctuation.bracket
+(RecordExpr__rb)    @punctuation.bracket
+(LambdaExpr__lpipe) @punctuation.bracket
+(LambdaExpr__rpipe) @punctuation.bracket
