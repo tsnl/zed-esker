@@ -5,12 +5,12 @@
 (IfExpr__if)   @keyword.conditional
 (IfExpr__else) @keyword.conditional
 (PubKw__pub)   @keyword
+(VarKw__var)   @keyword
 
 ; ------------------------------------------------------------------
 ; Operators
 ; ------------------------------------------------------------------
 
-(Bind__eq)           @operator
 (LambdaExpr__arrow)  @operator
 (ArrowBinary__arrow) @operator
 (DotExpr__dot)       @operator
@@ -57,6 +57,7 @@
 (BindDef__semi)    @punctuation.delimiter
 (LetExpr__semi)    @punctuation.delimiter
 (MetavarDef__semi) @punctuation.delimiter
+(Bind__colon)      @punctuation.delimiter
 (Field__colon)     @punctuation.delimiter
 (TypeAnno__colon)  @punctuation.delimiter
 (TypedName__colon) @punctuation.delimiter
