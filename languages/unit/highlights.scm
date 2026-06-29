@@ -2,77 +2,81 @@
 ; Keywords
 ; ------------------------------------------------------------------
 
-(IfExpr__if)   @keyword.conditional
-(IfExpr__else) @keyword.conditional
-(PubKw__pub)   @keyword
-(VarKw__var)   @keyword
+(CstIfExpr__if)   @keyword.conditional
+(CstIfExpr__else) @keyword.conditional
+(CstPubKw__pub)   @keyword
+(CstVarKw__var)   @keyword
 
 ; ------------------------------------------------------------------
 ; Operators
 ; ------------------------------------------------------------------
 
-(LambdaExpr__arrow)  @operator
-(ArrowBinary__arrow) @operator
-(DotExpr__dot)       @operator
-(AddOp)              @operator
-(MulOp)              @operator
-(CmpOp)              @operator
-(ShiftOp)            @operator
-(UnaryOp)            @operator
+(CstLambdaExpr__arrow)  @operator
+(CstArrowBinary__arrow) @operator
+(CstDotExpr__dot)       @operator
+(CstAddOp)              @operator
+(CstMulOp)              @operator
+(CstCmpOp)              @operator
+(CstShiftOp)            @operator
+(CstUnaryOp)            @operator
 
 ; ------------------------------------------------------------------
 ; Literals
 ; ------------------------------------------------------------------
 
-(LitBool)   @boolean
-(LitNumber) @number
-(LitString) @string
-(Comment)   @comment
+(CstLitBool)   @boolean
+(CstLitNumber) @number
+(CstLitString) @string
+(CstLitType)   @type.builtin
+(Comment)      @comment
 
 ; ------------------------------------------------------------------
 ; Identifiers
 ;   - dunder names      → @function.builtin
-;   - known primitives  → @type.builtin
+;   - known primitives  → @type.builtin  (non-keyword builtins)
 ;   - capitalized names → @type
 ;   - everything else   → @variable
+;
+; Primitive type spellings (`int`, `f64`, …) and `true`/`false` are
+; reserved keywords in the grammar (CstLitType / CstLitBool), so they
+; never appear as CstIdent_name.
 ; ------------------------------------------------------------------
 
-((Ident_name) @function.builtin
+((CstIdent_name) @function.builtin
   (#match? @function.builtin "^__.*__$"))
 
-((Ident_name) @type.builtin
+((CstIdent_name) @type.builtin
   (#any-of? @type.builtin
-    "type" "unit" "bool" "int" "float" "usize" "isize" "string"
-    "struct" "enum" "Fn" "Ten"))
+    "unit" "isize" "struct" "enum" "Fn" "Ten"))
 
-((Ident_name) @type
+((CstIdent_name) @type
   (#match? @type "^[A-Z]"))
 
-(Ident_name) @variable
+(CstIdent_name) @variable
 
 ; ------------------------------------------------------------------
 ; Punctuation — delimiters
 ; ------------------------------------------------------------------
 
-(BindDef__semi)    @punctuation.delimiter
-(LetExpr__semi)    @punctuation.delimiter
-(MetavarDef__semi) @punctuation.delimiter
-(Bind__colon)      @punctuation.delimiter
-(Field__colon)     @punctuation.delimiter
-(TypeAnno__colon)  @punctuation.delimiter
-(TypedName__colon) @punctuation.delimiter
+(CstBindDef__semi)    @punctuation.delimiter
+(CstLetExpr__semi)    @punctuation.delimiter
+(CstMetavarDef__semi) @punctuation.delimiter
+(CstBind__colon)      @punctuation.delimiter
+(CstField__colon)     @punctuation.delimiter
+(CstTypeAnno__colon)  @punctuation.delimiter
+(CstTypedName__colon) @punctuation.delimiter
 
 ; ------------------------------------------------------------------
 ; Punctuation — brackets
 ; ------------------------------------------------------------------
 
-(ParenExpr__lp)     @punctuation.bracket
-(ParenExpr__rp)     @punctuation.bracket
-(IfExpr__lp)        @punctuation.bracket
-(IfExpr__rp)        @punctuation.bracket
-(ArrayExpr__lb)     @punctuation.bracket
-(ArrayExpr__rb)     @punctuation.bracket
-(RecordExpr__lb)    @punctuation.bracket
-(RecordExpr__rb)    @punctuation.bracket
-(LambdaExpr__lpipe) @punctuation.bracket
-(LambdaExpr__rpipe) @punctuation.bracket
+(CstParenExpr__lp)     @punctuation.bracket
+(CstParenExpr__rp)     @punctuation.bracket
+(CstIfExpr__lp)        @punctuation.bracket
+(CstIfExpr__rp)        @punctuation.bracket
+(CstArrayExpr__lb)     @punctuation.bracket
+(CstArrayExpr__rb)     @punctuation.bracket
+(CstRecordExpr__lb)    @punctuation.bracket
+(CstRecordExpr__rb)    @punctuation.bracket
+(CstLambdaExpr__lpipe) @punctuation.bracket
+(CstLambdaExpr__rpipe) @punctuation.bracket

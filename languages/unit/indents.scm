@@ -1,3 +1,3 @@
-(ParenExpr  (ParenExpr__lp)  @indent (ParenExpr__rp)  @outdent)
-(RecordExpr (RecordExpr__lb) @indent (RecordExpr__rb) @outdent)
-(ArrayExpr  (ArrayExpr__lb)  @indent (ArrayExpr__rb)  @outdent)
+(CstParenExpr  (CstParenExpr__lp)  @indent (CstParenExpr__rp)  @outdent)
+(CstRecordExpr (CstRecordExpr__lb) @indent (CstRecordExpr__rb) @outdent)
+(CstArrayExpr  (CstArrayExpr__lb)  @indent (CstArrayExpr__rb)  @outdent)
