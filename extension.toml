@@ -8,4 +8,4 @@ languages = ["languages/unit"]
 
 [grammars.unit]
 repository = "https://github.com/tsnl/tree-sitter-unit"
-rev = "d227395a320b180fdbf8032c2b0c948529e563c5"
+rev = "a77200de257d1b9b3623ea8196e6f05d2f0ea4a6"
