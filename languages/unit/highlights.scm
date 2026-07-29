@@ -16,7 +16,6 @@
 (CstArrowBinary__arrow) @operator
 (CstCmpOp)              @operator
 (CstDotExpr__dot)       @operator
-(CstLambdaExpr__lead)   @operator
 (CstMulOp)              @operator
 (CstShiftOp)            @operator
 (CstUnaryOp)            @operator
@@ -25,19 +24,17 @@
 ; Literals
 ; ------------------------------------------------------------------
 
-(CstLitBool)       @boolean
-(CstLitNumber)     @number
-(CstLitString)     @string
-(CstIntrinsicType) @type.builtin
-(Comment)          @comment
+(CstLitBool)   @boolean
+(CstLitNumber) @number
+(CstLitString) @string
+(CstAtomType)  @type.builtin
+(Comment)      @comment
 
 ; ------------------------------------------------------------------
 ; Punctuation — delimiters
 ; ------------------------------------------------------------------
 
 (CstBindDef__semi)         @punctuation.delimiter
-(CstBind__colon)           @punctuation.delimiter
-(CstField__colon)          @punctuation.delimiter
 (CstLetExpr__semi)         @punctuation.delimiter
 (CstTypeAnnotation__colon) @punctuation.delimiter
 (CstTypedName__colon)      @punctuation.delimiter
@@ -46,18 +43,18 @@
 ; Punctuation — brackets
 ; ------------------------------------------------------------------
 
-(CstArrayExpr__lb)       @punctuation.bracket
-(CstArrayExpr__rb)       @punctuation.bracket
-(CstIfExpr__lp)          @punctuation.bracket
-(CstIfExpr__rp)          @punctuation.bracket
-(CstLambdaParams__lpipe) @punctuation.bracket
-(CstLambdaParams__rpipe) @punctuation.bracket
-(CstParenExpr__lp)       @punctuation.bracket
-(CstParenExpr__rp)       @punctuation.bracket
-(CstQuantifierList__lb)  @punctuation.bracket
-(CstQuantifierList__rb)  @punctuation.bracket
-(CstRecordExpr__lb)      @punctuation.bracket
-(CstRecordExpr__rb)      @punctuation.bracket
+(CstArrayExpr__lb)      @punctuation.bracket
+(CstArrayExpr__rb)      @punctuation.bracket
+(CstIfExpr__lp)         @punctuation.bracket
+(CstIfExpr__rp)         @punctuation.bracket
+(CstLambdaParams__lp)   @punctuation.bracket
+(CstLambdaParams__rp)   @punctuation.bracket
+(CstParenExpr__lp)      @punctuation.bracket
+(CstParenExpr__rp)      @punctuation.bracket
+(CstQuantifierList__lb) @punctuation.bracket
+(CstQuantifierList__rb) @punctuation.bracket
+(CstRecordExpr__lb)     @punctuation.bracket
+(CstRecordExpr__rb)     @punctuation.bracket
 
 ; ------------------------------------------------------------------
 ; Identifiers (hand-tuned — not inferred from the grammar)

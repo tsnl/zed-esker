@@ -2,7 +2,7 @@
 ; Do not edit — regenerate.
 (CstArrayExpr (CstArrayExpr__lb) @open (CstArrayExpr__rb) @close)
 (CstIfExpr (CstIfExpr__lp) @open (CstIfExpr__rp) @close)
-(CstLambdaParams (CstLambdaParams__lpipe) @open (CstLambdaParams__rpipe) @close)
+(CstLambdaParams (CstLambdaParams__lp) @open (CstLambdaParams__rp) @close)
 (CstParenExpr (CstParenExpr__lp) @open (CstParenExpr__rp) @close)
 (CstQuantifierList (CstQuantifierList__lb) @open (CstQuantifierList__rb) @close)
 (CstRecordExpr (CstRecordExpr__lb) @open (CstRecordExpr__rb) @close)
