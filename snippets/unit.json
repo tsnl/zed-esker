@@ -1,0 +1,7410 @@
+{
+  "\\!": {
+    "body": "¬",
+    "description": "¬"
+  },
+  "\\!!": {
+    "body": "‼",
+    "description": "‼"
+  },
+  "\\!?": {
+    "body": "⁉",
+    "description": "⁉"
+  },
+  "\\\"A": {
+    "body": "Ä",
+    "description": "Ä"
+  },
+  "\\\"E": {
+    "body": "Ë",
+    "description": "Ë"
+  },
+  "\\\"I": {
+    "body": "Ï",
+    "description": "Ï"
+  },
+  "\\\"O": {
+    "body": "Ö",
+    "description": "Ö"
+  },
+  "\\\"U": {
+    "body": "Ü",
+    "description": "Ü"
+  },
+  "\\\"a": {
+    "body": "ä",
+    "description": "ä"
+  },
+  "\\\"e": {
+    "body": "ë",
+    "description": "ë"
+  },
+  "\\\"i": {
+    "body": "ï",
+    "description": "ï"
+  },
+  "\\\"o": {
+    "body": "ö",
+    "description": "ö"
+  },
+  "\\\"u": {
+    "body": "ü",
+    "description": "ü"
+  },
+  "\\\"y": {
+    "body": "ÿ",
+    "description": "ÿ"
+  },
+  "\\#": {
+    "body": "♯",
+    "description": "♯"
+  },
+  "\\&": {
+    "body": "⅋",
+    "description": "⅋"
+  },
+  "\\'A": {
+    "body": "Á",
+    "description": "Á"
+  },
+  "\\'E": {
+    "body": "É",
+    "description": "É"
+  },
+  "\\'I": {
+    "body": "Í",
+    "description": "Í"
+  },
+  "\\'O": {
+    "body": "Ó",
+    "description": "Ó"
+  },
+  "\\'U": {
+    "body": "Ú",
+    "description": "Ú"
+  },
+  "\\'Y": {
+    "body": "Ý",
+    "description": "Ý"
+  },
+  "\\'a": {
+    "body": "á",
+    "description": "á"
+  },
+  "\\'e": {
+    "body": "é",
+    "description": "é"
+  },
+  "\\'i": {
+    "body": "í",
+    "description": "í"
+  },
+  "\\'o": {
+    "body": "ó",
+    "description": "ó"
+  },
+  "\\'u": {
+    "body": "ú",
+    "description": "ú"
+  },
+  "\\'y": {
+    "body": "ý",
+    "description": "ý"
+  },
+  "\\((": {
+    "body": "⸨",
+    "description": "⸨"
+  },
+  "\\(())": {
+    "body": "⸨$0⸩",
+    "description": "⸨⸩"
+  },
+  "\\()": {
+    "body": "($0)",
+    "description": "()"
+  },
+  "\\()_": {
+    "body": "($0)_",
+    "description": "()_"
+  },
+  "\\(=": {
+    "body": "≘",
+    "description": "≘"
+  },
+  "\\([": {
+    "body": "⟮",
+    "description": "⟮"
+  },
+  "\\([])'": {
+    "body": "⟮$0⟯",
+    "description": "⟮⟯"
+  },
+  "\\(b": {
+    "body": "⟅",
+    "description": "⟅"
+  },
+  "\\))": {
+    "body": "⸩",
+    "description": "⸩"
+  },
+  "\\)b": {
+    "body": "⟆",
+    "description": "⟆"
+  },
+  "\\*": {
+    "body": "⋆",
+    "description": "⋆"
+  },
+  "\\*=": {
+    "body": "≛",
+    "description": "≛"
+  },
+  "\\+ ": {
+    "body": "⊹",
+    "description": "⊹"
+  },
+  "\\-": {
+    "body": "⁻¹",
+    "description": "⁻¹"
+  },
+  "\\---": {
+    "body": "─",
+    "description": "─"
+  },
+  "\\--.": {
+    "body": "╌",
+    "description": "╌"
+  },
+  "\\--=": {
+    "body": "═",
+    "description": "═"
+  },
+  "\\-->": {
+    "body": "⟶",
+    "description": "⟶"
+  },
+  "\\--_": {
+    "body": "━",
+    "description": "━"
+  },
+  "\\-1": {
+    "body": "⁻¹",
+    "description": "⁻¹"
+  },
+  "\\-2": {
+    "body": "⁻²",
+    "description": "⁻²"
+  },
+  "\\-3": {
+    "body": "⁻³",
+    "description": "⁻³"
+  },
+  "\\-:": {
+    "body": "∹",
+    "description": "∹"
+  },
+  "\\->": {
+    "body": "→",
+    "description": "→"
+  },
+  "\\->n": {
+    "body": "↛",
+    "description": "↛"
+  },
+  "\\-]": {
+    "body": "⁆",
+    "description": "⁆"
+  },
+  "\\-int": {
+    "body": "⨍",
+    "description": "⨍"
+  },
+  "\\-o": {
+    "body": "⊸",
+    "description": "⊸"
+  },
+  "\\-{A}": {
+    "body": "Ā",
+    "description": "Ā"
+  },
+  "\\-{E}": {
+    "body": "Ē",
+    "description": "Ē"
+  },
+  "\\-{I}": {
+    "body": "Ī",
+    "description": "Ī"
+  },
+  "\\-{O}": {
+    "body": "Ō",
+    "description": "Ō"
+  },
+  "\\-{U}": {
+    "body": "Ū",
+    "description": "Ū"
+  },
+  "\\-{a}": {
+    "body": "ā",
+    "description": "ā"
+  },
+  "\\-{e}": {
+    "body": "ē",
+    "description": "ē"
+  },
+  "\\-{i}": {
+    "body": "ī",
+    "description": "ī"
+  },
+  "\\-{o}": {
+    "body": "ō",
+    "description": "ō"
+  },
+  "\\-{u}": {
+    "body": "ū",
+    "description": "ū"
+  },
+  "\\-|": {
+    "body": "⊣",
+    "description": "⊣"
+  },
+  "\\-~": {
+    "body": "≂",
+    "description": "≂"
+  },
+  "\\.": {
+    "body": "·",
+    "description": "·"
+  },
+  "\\.+": {
+    "body": "∔",
+    "description": "∔"
+  },
+  "\\.-": {
+    "body": "∸",
+    "description": "∸"
+  },
+  "\\...": {
+    "body": "⋯",
+    "description": "⋯"
+  },
+  "\\.=": {
+    "body": "≐",
+    "description": "≐"
+  },
+  "\\.=.": {
+    "body": "≑",
+    "description": "≑"
+  },
+  "\\/": {
+    "body": "⧸",
+    "description": "⧸"
+  },
+  "\\/L": {
+    "body": "Ł",
+    "description": "Ł"
+  },
+  "\\/O": {
+    "body": "Ø",
+    "description": "Ø"
+  },
+  "\\/o": {
+    "body": "ø",
+    "description": "ø"
+  },
+  "\\0": {
+    "body": "₀",
+    "description": "₀"
+  },
+  "\\1": {
+    "body": "₁",
+    "description": "₁"
+  },
+  "\\2": {
+    "body": "₂",
+    "description": "₂"
+  },
+  "\\3": {
+    "body": "₃",
+    "description": "₃"
+  },
+  "\\4": {
+    "body": "₄",
+    "description": "₄"
+  },
+  "\\5": {
+    "body": "₅",
+    "description": "₅"
+  },
+  "\\6": {
+    "body": "₆",
+    "description": "₆"
+  },
+  "\\7": {
+    "body": "₇",
+    "description": "₇"
+  },
+  "\\8": {
+    "body": "₈",
+    "description": "₈"
+  },
+  "\\9": {
+    "body": "₉",
+    "description": "₉"
+  },
+  "\\:": {
+    "body": "∶",
+    "description": "∶"
+  },
+  "\\::": {
+    "body": "∷",
+    "description": "∷"
+  },
+  "\\::-": {
+    "body": "∺",
+    "description": "∺"
+  },
+  "\\:=": {
+    "body": "≔",
+    "description": "≔"
+  },
+  "\\:>": {
+    "body": "⋗",
+    "description": "⋗"
+  },
+  "\\:t": {
+    "body": "⦂",
+    "description": "⦂"
+  },
+  "\\:~": {
+    "body": "∻",
+    "description": "∻"
+  },
+  "\\<": {
+    "body": "⟨",
+    "description": "⟨"
+  },
+  "\\<-": {
+    "body": "←",
+    "description": "←"
+  },
+  "\\<--": {
+    "body": "⟵",
+    "description": "⟵"
+  },
+  "\\<-->": {
+    "body": "⟷",
+    "description": "⟷"
+  },
+  "\\<->": {
+    "body": "↔",
+    "description": "↔"
+  },
+  "\\<->n": {
+    "body": "↮",
+    "description": "↮"
+  },
+  "\\<-n": {
+    "body": "↚",
+    "description": "↚"
+  },
+  "\\<:": {
+    "body": "⋖",
+    "description": "⋖"
+  },
+  "\\<<": {
+    "body": "⟪",
+    "description": "⟪"
+  },
+  "\\<=": {
+    "body": "≤",
+    "description": "≤"
+  },
+  "\\<=>": {
+    "body": "⇔",
+    "description": "⇔"
+  },
+  "\\<=>n": {
+    "body": "⇎",
+    "description": "⇎"
+  },
+  "\\<=n": {
+    "body": "≰",
+    "description": "≰"
+  },
+  "\\<>": {
+    "body": "⟨$0⟩",
+    "description": "⟨⟩"
+  },
+  "\\<|": {
+    "body": "⧏",
+    "description": "⧏"
+  },
+  "\\<~": {
+    "body": "≲",
+    "description": "≲"
+  },
+  "\\<~n": {
+    "body": "⋦",
+    "description": "⋦"
+  },
+  "\\<~nn": {
+    "body": "≴",
+    "description": "≴"
+  },
+  "\\=:": {
+    "body": "≕",
+    "description": "≕"
+  },
+  "\\==": {
+    "body": "≡",
+    "description": "≡"
+  },
+  "\\===": {
+    "body": "≣",
+    "description": "≣"
+  },
+  "\\==>": {
+    "body": "⟹",
+    "description": "⟹"
+  },
+  "\\==n": {
+    "body": "≢",
+    "description": "≢"
+  },
+  "\\=>": {
+    "body": "⇒",
+    "description": "⇒"
+  },
+  "\\=>n": {
+    "body": "⇏",
+    "description": "⇏"
+  },
+  "\\=n": {
+    "body": "≠",
+    "description": "≠"
+  },
+  "\\=o": {
+    "body": "≗",
+    "description": "≗"
+  },
+  "\\>": {
+    "body": "⟩",
+    "description": "⟩"
+  },
+  "\\>=": {
+    "body": "≥",
+    "description": "≥"
+  },
+  "\\>=n": {
+    "body": "≱",
+    "description": "≱"
+  },
+  "\\>>": {
+    "body": "⟫",
+    "description": "⟫"
+  },
+  "\\>n": {
+    "body": "≯",
+    "description": "≯"
+  },
+  "\\>~": {
+    "body": "≳",
+    "description": "≳"
+  },
+  "\\>~n": {
+    "body": "⋧",
+    "description": "⋧"
+  },
+  "\\>~nn": {
+    "body": "≵",
+    "description": "≵"
+  },
+  "\\?": {
+    "body": "¿",
+    "description": "¿"
+  },
+  "\\?!": {
+    "body": "‽",
+    "description": "‽"
+  },
+  "\\?=": {
+    "body": "≟",
+    "description": "≟"
+  },
+  "\\??": {
+    "body": "⁇",
+    "description": "⁇"
+  },
+  "\\A": {
+    "body": "𝔸",
+    "description": "𝔸"
+  },
+  "\\AA": {
+    "body": "Å",
+    "description": "Å"
+  },
+  "\\AE": {
+    "body": "Æ",
+    "description": "Æ"
+  },
+  "\\Alpha": {
+    "body": "Α",
+    "description": "Α"
+  },
+  "\\And": {
+    "body": "⋀",
+    "description": "⋀"
+  },
+  "\\Beta": {
+    "body": "Β",
+    "description": "Β"
+  },
+  "\\Box": {
+    "body": "□",
+    "description": "□"
+  },
+  "\\Bumpeq": {
+    "body": "≎",
+    "description": "≎"
+  },
+  "\\C": {
+    "body": "ℂ",
+    "description": "ℂ"
+  },
+  "\\Cap": {
+    "body": "⋒",
+    "description": "⋒"
+  },
+  "\\Chi": {
+    "body": "Χ",
+    "description": "Χ"
+  },
+  "\\Com": {
+    "body": "ℂ",
+    "description": "ℂ"
+  },
+  "\\Complement": {
+    "body": "∁",
+    "description": "∁"
+  },
+  "\\Cup": {
+    "body": "⋓",
+    "description": "⋓"
+  },
+  "\\D": {
+    "body": "Δ",
+    "description": "Δ"
+  },
+  "\\DH": {
+    "body": "Ð",
+    "description": "Ð"
+  },
+  "\\Dei": {
+    "body": "Ϯ",
+    "description": "Ϯ"
+  },
+  "\\Delta": {
+    "body": "Δ",
+    "description": "Δ"
+  },
+  "\\Diamond": {
+    "body": "◇",
+    "description": "◇"
+  },
+  "\\Digamma": {
+    "body": "Ϝ",
+    "description": "Ϝ"
+  },
+  "\\Downarrow": {
+    "body": "⇓",
+    "description": "⇓"
+  },
+  "\\Epsilon": {
+    "body": "Ε",
+    "description": "Ε"
+  },
+  "\\Eta": {
+    "body": "Η",
+    "description": "Η"
+  },
+  "\\F": {
+    "body": "𝔽",
+    "description": "𝔽"
+  },
+  "\\Fei": {
+    "body": "Ϥ",
+    "description": "Ϥ"
+  },
+  "\\Frowny": {
+    "body": "☹",
+    "description": "☹"
+  },
+  "\\G": {
+    "body": "Γ",
+    "description": "Γ"
+  },
+  "\\GA": {
+    "body": "Α",
+    "description": "Α"
+  },
+  "\\GB": {
+    "body": "Β",
+    "description": "Β"
+  },
+  "\\GC": {
+    "body": "Χ",
+    "description": "Χ"
+  },
+  "\\GD": {
+    "body": "Δ",
+    "description": "Δ"
+  },
+  "\\GE": {
+    "body": "Ε",
+    "description": "Ε"
+  },
+  "\\GF": {
+    "body": "Φ",
+    "description": "Φ"
+  },
+  "\\GG": {
+    "body": "Γ",
+    "description": "Γ"
+  },
+  "\\GI": {
+    "body": "Ι",
+    "description": "Ι"
+  },
+  "\\GK": {
+    "body": "Κ",
+    "description": "Κ"
+  },
+  "\\GL": {
+    "body": "Λ",
+    "description": "Λ"
+  },
+  "\\GM": {
+    "body": "Μ",
+    "description": "Μ"
+  },
+  "\\GN": {
+    "body": "Ν",
+    "description": "Ν"
+  },
+  "\\GO": {
+    "body": "Ω",
+    "description": "Ω"
+  },
+  "\\GP": {
+    "body": "Ψ",
+    "description": "Ψ"
+  },
+  "\\GR": {
+    "body": "Ρ",
+    "description": "Ρ"
+  },
+  "\\GS": {
+    "body": "Σ",
+    "description": "Σ"
+  },
+  "\\GT": {
+    "body": "Τ",
+    "description": "Τ"
+  },
+  "\\GTH": {
+    "body": "Θ",
+    "description": "Θ"
+  },
+  "\\GU": {
+    "body": "Υ",
+    "description": "Υ"
+  },
+  "\\GX": {
+    "body": "Ξ",
+    "description": "Ξ"
+  },
+  "\\GZ": {
+    "body": "Ζ",
+    "description": "Ζ"
+  },
+  "\\Ga": {
+    "body": "α",
+    "description": "α"
+  },
+  "\\Gamma": {
+    "body": "Γ",
+    "description": "Γ"
+  },
+  "\\Gangia": {
+    "body": "Ϫ",
+    "description": "Ϫ"
+  },
+  "\\Gb": {
+    "body": "β",
+    "description": "β"
+  },
+  "\\Gc": {
+    "body": "χ",
+    "description": "χ"
+  },
+  "\\Gd": {
+    "body": "δ",
+    "description": "δ"
+  },
+  "\\Ge": {
+    "body": "ε",
+    "description": "ε"
+  },
+  "\\Gf": {
+    "body": "φ",
+    "description": "φ"
+  },
+  "\\Gg": {
+    "body": "γ",
+    "description": "γ"
+  },
+  "\\Gi": {
+    "body": "ι",
+    "description": "ι"
+  },
+  "\\Gk": {
+    "body": "κ",
+    "description": "κ"
+  },
+  "\\Gl": {
+    "body": "λ",
+    "description": "λ"
+  },
+  "\\Gl-": {
+    "body": "ƛ",
+    "description": "ƛ"
+  },
+  "\\Glb": {
+    "body": "⨅",
+    "description": "⨅"
+  },
+  "\\Gm": {
+    "body": "μ",
+    "description": "μ"
+  },
+  "\\Gn": {
+    "body": "ν",
+    "description": "ν"
+  },
+  "\\Go": {
+    "body": "ω",
+    "description": "ω"
+  },
+  "\\Gp": {
+    "body": "ψ",
+    "description": "ψ"
+  },
+  "\\Gr": {
+    "body": "ρ",
+    "description": "ρ"
+  },
+  "\\Gs": {
+    "body": "σ",
+    "description": "σ"
+  },
+  "\\Gt": {
+    "body": "τ",
+    "description": "τ"
+  },
+  "\\Gth": {
+    "body": "θ",
+    "description": "θ"
+  },
+  "\\Gu": {
+    "body": "υ",
+    "description": "υ"
+  },
+  "\\Gx": {
+    "body": "ξ",
+    "description": "ξ"
+  },
+  "\\Gz": {
+    "body": "ζ",
+    "description": "ζ"
+  },
+  "\\H": {
+    "body": "ℍ",
+    "description": "ℍ"
+  },
+  "\\Heta": {
+    "body": "Ͱ",
+    "description": "Ͱ"
+  },
+  "\\Hori": {
+    "body": "Ϩ",
+    "description": "Ϩ"
+  },
+  "\\I": {
+    "body": "⋂",
+    "description": "⋂"
+  },
+  "\\I0": {
+    "body": "⋂₀",
+    "description": "⋂₀"
+  },
+  "\\Im": {
+    "body": "ℑ",
+    "description": "ℑ"
+  },
+  "\\Inf": {
+    "body": "⨅",
+    "description": "⨅"
+  },
+  "\\Int": {
+    "body": "ℤ",
+    "description": "ℤ"
+  },
+  "\\Inter": {
+    "body": "⋂",
+    "description": "⋂"
+  },
+  "\\Iota": {
+    "body": "Ι",
+    "description": "Ι"
+  },
+  "\\Join": {
+    "body": "⨆",
+    "description": "⨆"
+  },
+  "\\K": {
+    "body": "𝕂",
+    "description": "𝕂"
+  },
+  "\\Kappa": {
+    "body": "Κ",
+    "description": "Κ"
+  },
+  "\\Khei": {
+    "body": "Ϧ",
+    "description": "Ϧ"
+  },
+  "\\Koppa": {
+    "body": "Ϟ",
+    "description": "Ϟ"
+  },
+  "\\L": {
+    "body": "Λ",
+    "description": "Λ"
+  },
+  "\\Lambda": {
+    "body": "Λ",
+    "description": "Λ"
+  },
+  "\\Lamda": {
+    "body": "Λ",
+    "description": "Λ"
+  },
+  "\\Leftarrow": {
+    "body": "⇐",
+    "description": "⇐"
+  },
+  "\\Leftrightarrow": {
+    "body": "⇔",
+    "description": "⇔"
+  },
+  "\\Letter": {
+    "body": "✉",
+    "description": "✉"
+  },
+  "\\Ll": {
+    "body": "⋘",
+    "description": "⋘"
+  },
+  "\\Lleftarrow": {
+    "body": "⇚",
+    "description": "⇚"
+  },
+  "\\Longleftarrow": {
+    "body": "⇐",
+    "description": "⇐"
+  },
+  "\\Longleftrightarrow": {
+    "body": "⇔",
+    "description": "⇔"
+  },
+  "\\Longrightarrow": {
+    "body": "⇒",
+    "description": "⇒"
+  },
+  "\\Lsh": {
+    "body": "↰",
+    "description": "↰"
+  },
+  "\\Lub": {
+    "body": "⨆",
+    "description": "⨆"
+  },
+  "\\MCA": {
+    "body": "𝓐",
+    "description": "𝓐"
+  },
+  "\\MCB": {
+    "body": "𝓑",
+    "description": "𝓑"
+  },
+  "\\MCC": {
+    "body": "𝓒",
+    "description": "𝓒"
+  },
+  "\\MCD": {
+    "body": "𝓓",
+    "description": "𝓓"
+  },
+  "\\MCE": {
+    "body": "𝓔",
+    "description": "𝓔"
+  },
+  "\\MCF": {
+    "body": "𝓕",
+    "description": "𝓕"
+  },
+  "\\MCG": {
+    "body": "𝓖",
+    "description": "𝓖"
+  },
+  "\\MCH": {
+    "body": "𝓗",
+    "description": "𝓗"
+  },
+  "\\MCI": {
+    "body": "𝓘",
+    "description": "𝓘"
+  },
+  "\\MCJ": {
+    "body": "𝓙",
+    "description": "𝓙"
+  },
+  "\\MCK": {
+    "body": "𝓚",
+    "description": "𝓚"
+  },
+  "\\MCL": {
+    "body": "𝓛",
+    "description": "𝓛"
+  },
+  "\\MCM": {
+    "body": "𝓜",
+    "description": "𝓜"
+  },
+  "\\MCN": {
+    "body": "𝓝",
+    "description": "𝓝"
+  },
+  "\\MCO": {
+    "body": "𝓞",
+    "description": "𝓞"
+  },
+  "\\MCP": {
+    "body": "𝓟",
+    "description": "𝓟"
+  },
+  "\\MCQ": {
+    "body": "𝓠",
+    "description": "𝓠"
+  },
+  "\\MCR": {
+    "body": "𝓡",
+    "description": "𝓡"
+  },
+  "\\MCS": {
+    "body": "𝓢",
+    "description": "𝓢"
+  },
+  "\\MCT": {
+    "body": "𝓣",
+    "description": "𝓣"
+  },
+  "\\MCU": {
+    "body": "𝓤",
+    "description": "𝓤"
+  },
+  "\\MCV": {
+    "body": "𝓥",
+    "description": "𝓥"
+  },
+  "\\MCW": {
+    "body": "𝓦",
+    "description": "𝓦"
+  },
+  "\\MCX": {
+    "body": "𝓧",
+    "description": "𝓧"
+  },
+  "\\MCY": {
+    "body": "𝓨",
+    "description": "𝓨"
+  },
+  "\\MCZ": {
+    "body": "𝓩",
+    "description": "𝓩"
+  },
+  "\\MCa": {
+    "body": "𝓪",
+    "description": "𝓪"
+  },
+  "\\MCb": {
+    "body": "𝓫",
+    "description": "𝓫"
+  },
+  "\\MCc": {
+    "body": "𝓬",
+    "description": "𝓬"
+  },
+  "\\MCd": {
+    "body": "𝓭",
+    "description": "𝓭"
+  },
+  "\\MCe": {
+    "body": "𝓮",
+    "description": "𝓮"
+  },
+  "\\MCf": {
+    "body": "𝓯",
+    "description": "𝓯"
+  },
+  "\\MCg": {
+    "body": "𝓰",
+    "description": "𝓰"
+  },
+  "\\MCh": {
+    "body": "𝓱",
+    "description": "𝓱"
+  },
+  "\\MCi": {
+    "body": "𝓲",
+    "description": "𝓲"
+  },
+  "\\MCj": {
+    "body": "𝓳",
+    "description": "𝓳"
+  },
+  "\\MCk": {
+    "body": "𝓴",
+    "description": "𝓴"
+  },
+  "\\MCl": {
+    "body": "𝓵",
+    "description": "𝓵"
+  },
+  "\\MCm": {
+    "body": "𝓶",
+    "description": "𝓶"
+  },
+  "\\MCn": {
+    "body": "𝓷",
+    "description": "𝓷"
+  },
+  "\\MCo": {
+    "body": "𝓸",
+    "description": "𝓸"
+  },
+  "\\MCp": {
+    "body": "𝓹",
+    "description": "𝓹"
+  },
+  "\\MCq": {
+    "body": "𝓺",
+    "description": "𝓺"
+  },
+  "\\MCr": {
+    "body": "𝓻",
+    "description": "𝓻"
+  },
+  "\\MCs": {
+    "body": "𝓼",
+    "description": "𝓼"
+  },
+  "\\MCt": {
+    "body": "𝓽",
+    "description": "𝓽"
+  },
+  "\\MCu": {
+    "body": "𝓾",
+    "description": "𝓾"
+  },
+  "\\MCv": {
+    "body": "𝓿",
+    "description": "𝓿"
+  },
+  "\\MCw": {
+    "body": "𝔀",
+    "description": "𝔀"
+  },
+  "\\MCx": {
+    "body": "𝔁",
+    "description": "𝔁"
+  },
+  "\\MCy": {
+    "body": "𝔂",
+    "description": "𝔂"
+  },
+  "\\MCz": {
+    "body": "𝔃",
+    "description": "𝔃"
+  },
+  "\\MIA": {
+    "body": "𝑨",
+    "description": "𝑨"
+  },
+  "\\MIB": {
+    "body": "𝑩",
+    "description": "𝑩"
+  },
+  "\\MIC": {
+    "body": "𝑪",
+    "description": "𝑪"
+  },
+  "\\MID": {
+    "body": "𝑫",
+    "description": "𝑫"
+  },
+  "\\MIE": {
+    "body": "𝑬",
+    "description": "𝑬"
+  },
+  "\\MIF": {
+    "body": "𝑭",
+    "description": "𝑭"
+  },
+  "\\MIG": {
+    "body": "𝑮",
+    "description": "𝑮"
+  },
+  "\\MIH": {
+    "body": "𝑯",
+    "description": "𝑯"
+  },
+  "\\MII": {
+    "body": "𝑰",
+    "description": "𝑰"
+  },
+  "\\MIJ": {
+    "body": "𝑱",
+    "description": "𝑱"
+  },
+  "\\MIK": {
+    "body": "𝑲",
+    "description": "𝑲"
+  },
+  "\\MIL": {
+    "body": "𝑳",
+    "description": "𝑳"
+  },
+  "\\MIM": {
+    "body": "𝑴",
+    "description": "𝑴"
+  },
+  "\\MIN": {
+    "body": "𝑵",
+    "description": "𝑵"
+  },
+  "\\MIO": {
+    "body": "𝑶",
+    "description": "𝑶"
+  },
+  "\\MIP": {
+    "body": "𝑷",
+    "description": "𝑷"
+  },
+  "\\MIQ": {
+    "body": "𝑸",
+    "description": "𝑸"
+  },
+  "\\MIR": {
+    "body": "𝑹",
+    "description": "𝑹"
+  },
+  "\\MIS": {
+    "body": "𝑺",
+    "description": "𝑺"
+  },
+  "\\MIT": {
+    "body": "𝑻",
+    "description": "𝑻"
+  },
+  "\\MIU": {
+    "body": "𝑼",
+    "description": "𝑼"
+  },
+  "\\MIV": {
+    "body": "𝑽",
+    "description": "𝑽"
+  },
+  "\\MIW": {
+    "body": "𝑾",
+    "description": "𝑾"
+  },
+  "\\MIX": {
+    "body": "𝑿",
+    "description": "𝑿"
+  },
+  "\\MIY": {
+    "body": "𝒀",
+    "description": "𝒀"
+  },
+  "\\MIZ": {
+    "body": "𝒁",
+    "description": "𝒁"
+  },
+  "\\MIa": {
+    "body": "𝒂",
+    "description": "𝒂"
+  },
+  "\\MIb": {
+    "body": "𝒃",
+    "description": "𝒃"
+  },
+  "\\MIc": {
+    "body": "𝒄",
+    "description": "𝒄"
+  },
+  "\\MId": {
+    "body": "𝒅",
+    "description": "𝒅"
+  },
+  "\\MIe": {
+    "body": "𝒆",
+    "description": "𝒆"
+  },
+  "\\MIf": {
+    "body": "𝒇",
+    "description": "𝒇"
+  },
+  "\\MIg": {
+    "body": "𝒈",
+    "description": "𝒈"
+  },
+  "\\MIh": {
+    "body": "𝒉",
+    "description": "𝒉"
+  },
+  "\\MIi": {
+    "body": "𝒊",
+    "description": "𝒊"
+  },
+  "\\MIj": {
+    "body": "𝒋",
+    "description": "𝒋"
+  },
+  "\\MIk": {
+    "body": "𝒌",
+    "description": "𝒌"
+  },
+  "\\MIl": {
+    "body": "𝒍",
+    "description": "𝒍"
+  },
+  "\\MIm": {
+    "body": "𝒎",
+    "description": "𝒎"
+  },
+  "\\MIn": {
+    "body": "𝒏",
+    "description": "𝒏"
+  },
+  "\\MIo": {
+    "body": "𝒐",
+    "description": "𝒐"
+  },
+  "\\MIp": {
+    "body": "𝒑",
+    "description": "𝒑"
+  },
+  "\\MIq": {
+    "body": "𝒒",
+    "description": "𝒒"
+  },
+  "\\MIr": {
+    "body": "𝒓",
+    "description": "𝒓"
+  },
+  "\\MIs": {
+    "body": "𝒔",
+    "description": "𝒔"
+  },
+  "\\MIt": {
+    "body": "𝒕",
+    "description": "𝒕"
+  },
+  "\\MIu": {
+    "body": "𝒖",
+    "description": "𝒖"
+  },
+  "\\MIv": {
+    "body": "𝒗",
+    "description": "𝒗"
+  },
+  "\\MIw": {
+    "body": "𝒘",
+    "description": "𝒘"
+  },
+  "\\MIx": {
+    "body": "𝒙",
+    "description": "𝒙"
+  },
+  "\\MIy": {
+    "body": "𝒚",
+    "description": "𝒚"
+  },
+  "\\MIz": {
+    "body": "𝒛",
+    "description": "𝒛"
+  },
+  "\\McA": {
+    "body": "𝒜",
+    "description": "𝒜"
+  },
+  "\\McB": {
+    "body": "ℬ",
+    "description": "ℬ"
+  },
+  "\\McC": {
+    "body": "𝒞",
+    "description": "𝒞"
+  },
+  "\\McD": {
+    "body": "𝒟",
+    "description": "𝒟"
+  },
+  "\\McE": {
+    "body": "ℰ",
+    "description": "ℰ"
+  },
+  "\\McF": {
+    "body": "ℱ",
+    "description": "ℱ"
+  },
+  "\\McG": {
+    "body": "𝒢",
+    "description": "𝒢"
+  },
+  "\\McH": {
+    "body": "ℋ",
+    "description": "ℋ"
+  },
+  "\\McI": {
+    "body": "ℐ",
+    "description": "ℐ"
+  },
+  "\\McJ": {
+    "body": "𝒥",
+    "description": "𝒥"
+  },
+  "\\McK": {
+    "body": "𝒦",
+    "description": "𝒦"
+  },
+  "\\McL": {
+    "body": "ℒ",
+    "description": "ℒ"
+  },
+  "\\McM": {
+    "body": "ℳ",
+    "description": "ℳ"
+  },
+  "\\McN": {
+    "body": "𝒩",
+    "description": "𝒩"
+  },
+  "\\McO": {
+    "body": "𝒪",
+    "description": "𝒪"
+  },
+  "\\McP": {
+    "body": "𝒫",
+    "description": "𝒫"
+  },
+  "\\McQ": {
+    "body": "𝒬",
+    "description": "𝒬"
+  },
+  "\\McR": {
+    "body": "ℛ",
+    "description": "ℛ"
+  },
+  "\\McS": {
+    "body": "𝒮",
+    "description": "𝒮"
+  },
+  "\\McT": {
+    "body": "𝒯",
+    "description": "𝒯"
+  },
+  "\\McU": {
+    "body": "𝒰",
+    "description": "𝒰"
+  },
+  "\\McV": {
+    "body": "𝒱",
+    "description": "𝒱"
+  },
+  "\\McW": {
+    "body": "𝒲",
+    "description": "𝒲"
+  },
+  "\\McX": {
+    "body": "𝒳",
+    "description": "𝒳"
+  },
+  "\\McY": {
+    "body": "𝒴",
+    "description": "𝒴"
+  },
+  "\\McZ": {
+    "body": "𝒵",
+    "description": "𝒵"
+  },
+  "\\Mca": {
+    "body": "𝒶",
+    "description": "𝒶"
+  },
+  "\\Mcb": {
+    "body": "𝒷",
+    "description": "𝒷"
+  },
+  "\\Mcc": {
+    "body": "𝒸",
+    "description": "𝒸"
+  },
+  "\\Mcd": {
+    "body": "𝒹",
+    "description": "𝒹"
+  },
+  "\\Mce": {
+    "body": "ℯ",
+    "description": "ℯ"
+  },
+  "\\Mcf": {
+    "body": "𝒻",
+    "description": "𝒻"
+  },
+  "\\Mcg": {
+    "body": "ℊ",
+    "description": "ℊ"
+  },
+  "\\Mch": {
+    "body": "𝒽",
+    "description": "𝒽"
+  },
+  "\\Mci": {
+    "body": "𝒾",
+    "description": "𝒾"
+  },
+  "\\Mcj": {
+    "body": "𝒿",
+    "description": "𝒿"
+  },
+  "\\Mck": {
+    "body": "𝓀",
+    "description": "𝓀"
+  },
+  "\\Mcl": {
+    "body": "𝓁",
+    "description": "𝓁"
+  },
+  "\\Mcm": {
+    "body": "𝓂",
+    "description": "𝓂"
+  },
+  "\\Mcn": {
+    "body": "𝓃",
+    "description": "𝓃"
+  },
+  "\\Mco": {
+    "body": "ℴ",
+    "description": "ℴ"
+  },
+  "\\Mcp": {
+    "body": "𝓅",
+    "description": "𝓅"
+  },
+  "\\Mcq": {
+    "body": "𝓆",
+    "description": "𝓆"
+  },
+  "\\Mcr": {
+    "body": "𝓇",
+    "description": "𝓇"
+  },
+  "\\Mcs": {
+    "body": "𝓈",
+    "description": "𝓈"
+  },
+  "\\Mct": {
+    "body": "𝓉",
+    "description": "𝓉"
+  },
+  "\\Mcu": {
+    "body": "𝓊",
+    "description": "𝓊"
+  },
+  "\\Mcv": {
+    "body": "𝓋",
+    "description": "𝓋"
+  },
+  "\\Mcw": {
+    "body": "𝓌",
+    "description": "𝓌"
+  },
+  "\\Mcx": {
+    "body": "𝓍",
+    "description": "𝓍"
+  },
+  "\\Mcy": {
+    "body": "𝓎",
+    "description": "𝓎"
+  },
+  "\\Mcz": {
+    "body": "𝓏",
+    "description": "𝓏"
+  },
+  "\\Meet": {
+    "body": "⨅",
+    "description": "⨅"
+  },
+  "\\MfA": {
+    "body": "𝔄",
+    "description": "𝔄"
+  },
+  "\\MfB": {
+    "body": "𝔅",
+    "description": "𝔅"
+  },
+  "\\MfC": {
+    "body": "ℭ",
+    "description": "ℭ"
+  },
+  "\\MfD": {
+    "body": "𝔇",
+    "description": "𝔇"
+  },
+  "\\MfE": {
+    "body": "𝔈",
+    "description": "𝔈"
+  },
+  "\\MfF": {
+    "body": "𝔉",
+    "description": "𝔉"
+  },
+  "\\MfG": {
+    "body": "𝔊",
+    "description": "𝔊"
+  },
+  "\\MfH": {
+    "body": "ℌ",
+    "description": "ℌ"
+  },
+  "\\MfI": {
+    "body": "ℑ",
+    "description": "ℑ"
+  },
+  "\\MfJ": {
+    "body": "𝔍",
+    "description": "𝔍"
+  },
+  "\\MfK": {
+    "body": "𝔎",
+    "description": "𝔎"
+  },
+  "\\MfL": {
+    "body": "𝔏",
+    "description": "𝔏"
+  },
+  "\\MfM": {
+    "body": "𝔐",
+    "description": "𝔐"
+  },
+  "\\MfN": {
+    "body": "𝔑",
+    "description": "𝔑"
+  },
+  "\\MfO": {
+    "body": "𝔒",
+    "description": "𝔒"
+  },
+  "\\MfP": {
+    "body": "𝔓",
+    "description": "𝔓"
+  },
+  "\\MfQ": {
+    "body": "𝔔",
+    "description": "𝔔"
+  },
+  "\\MfR": {
+    "body": "ℜ",
+    "description": "ℜ"
+  },
+  "\\MfS": {
+    "body": "𝔖",
+    "description": "𝔖"
+  },
+  "\\MfT": {
+    "body": "𝔗",
+    "description": "𝔗"
+  },
+  "\\MfU": {
+    "body": "𝔘",
+    "description": "𝔘"
+  },
+  "\\MfV": {
+    "body": "𝔙",
+    "description": "𝔙"
+  },
+  "\\MfW": {
+    "body": "𝔚",
+    "description": "𝔚"
+  },
+  "\\MfX": {
+    "body": "𝔛",
+    "description": "𝔛"
+  },
+  "\\MfY": {
+    "body": "𝔜",
+    "description": "𝔜"
+  },
+  "\\MfZ": {
+    "body": "ℨ",
+    "description": "ℨ"
+  },
+  "\\Mfa": {
+    "body": "𝔞",
+    "description": "𝔞"
+  },
+  "\\Mfb": {
+    "body": "𝔟",
+    "description": "𝔟"
+  },
+  "\\Mfc": {
+    "body": "𝔠",
+    "description": "𝔠"
+  },
+  "\\Mfd": {
+    "body": "𝔡",
+    "description": "𝔡"
+  },
+  "\\Mfe": {
+    "body": "𝔢",
+    "description": "𝔢"
+  },
+  "\\Mff": {
+    "body": "𝔣",
+    "description": "𝔣"
+  },
+  "\\Mfg": {
+    "body": "𝔤",
+    "description": "𝔤"
+  },
+  "\\Mfh": {
+    "body": "𝔥",
+    "description": "𝔥"
+  },
+  "\\Mfi": {
+    "body": "𝔦",
+    "description": "𝔦"
+  },
+  "\\Mfj": {
+    "body": "𝔧",
+    "description": "𝔧"
+  },
+  "\\Mfk": {
+    "body": "𝔨",
+    "description": "𝔨"
+  },
+  "\\Mfl": {
+    "body": "𝔩",
+    "description": "𝔩"
+  },
+  "\\Mfm": {
+    "body": "𝔪",
+    "description": "𝔪"
+  },
+  "\\Mfn": {
+    "body": "𝔫",
+    "description": "𝔫"
+  },
+  "\\Mfo": {
+    "body": "𝔬",
+    "description": "𝔬"
+  },
+  "\\Mfp": {
+    "body": "𝔭",
+    "description": "𝔭"
+  },
+  "\\Mfq": {
+    "body": "𝔮",
+    "description": "𝔮"
+  },
+  "\\Mfr": {
+    "body": "𝔯",
+    "description": "𝔯"
+  },
+  "\\Mfs": {
+    "body": "𝔰",
+    "description": "𝔰"
+  },
+  "\\Mft": {
+    "body": "𝔱",
+    "description": "𝔱"
+  },
+  "\\Mfu": {
+    "body": "𝔲",
+    "description": "𝔲"
+  },
+  "\\Mfv": {
+    "body": "𝔳",
+    "description": "𝔳"
+  },
+  "\\Mfw": {
+    "body": "𝔴",
+    "description": "𝔴"
+  },
+  "\\Mfx": {
+    "body": "𝔵",
+    "description": "𝔵"
+  },
+  "\\Mfy": {
+    "body": "𝔶",
+    "description": "𝔶"
+  },
+  "\\Mfz": {
+    "body": "𝔷",
+    "description": "𝔷"
+  },
+  "\\MiA": {
+    "body": "𝐴",
+    "description": "𝐴"
+  },
+  "\\MiB": {
+    "body": "𝐵",
+    "description": "𝐵"
+  },
+  "\\MiC": {
+    "body": "𝐶",
+    "description": "𝐶"
+  },
+  "\\MiD": {
+    "body": "𝐷",
+    "description": "𝐷"
+  },
+  "\\MiE": {
+    "body": "𝐸",
+    "description": "𝐸"
+  },
+  "\\MiF": {
+    "body": "𝐹",
+    "description": "𝐹"
+  },
+  "\\MiG": {
+    "body": "𝐺",
+    "description": "𝐺"
+  },
+  "\\MiH": {
+    "body": "𝐻",
+    "description": "𝐻"
+  },
+  "\\MiI": {
+    "body": "𝐼",
+    "description": "𝐼"
+  },
+  "\\MiJ": {
+    "body": "𝐽",
+    "description": "𝐽"
+  },
+  "\\MiK": {
+    "body": "𝐾",
+    "description": "𝐾"
+  },
+  "\\MiL": {
+    "body": "𝐿",
+    "description": "𝐿"
+  },
+  "\\MiM": {
+    "body": "𝑀",
+    "description": "𝑀"
+  },
+  "\\MiN": {
+    "body": "𝑁",
+    "description": "𝑁"
+  },
+  "\\MiO": {
+    "body": "𝑂",
+    "description": "𝑂"
+  },
+  "\\MiP": {
+    "body": "𝑃",
+    "description": "𝑃"
+  },
+  "\\MiQ": {
+    "body": "𝑄",
+    "description": "𝑄"
+  },
+  "\\MiR": {
+    "body": "𝑅",
+    "description": "𝑅"
+  },
+  "\\MiS": {
+    "body": "𝑆",
+    "description": "𝑆"
+  },
+  "\\MiT": {
+    "body": "𝑇",
+    "description": "𝑇"
+  },
+  "\\MiU": {
+    "body": "𝑈",
+    "description": "𝑈"
+  },
+  "\\MiV": {
+    "body": "𝑉",
+    "description": "𝑉"
+  },
+  "\\MiW": {
+    "body": "𝑊",
+    "description": "𝑊"
+  },
+  "\\MiX": {
+    "body": "𝑋",
+    "description": "𝑋"
+  },
+  "\\MiY": {
+    "body": "𝑌",
+    "description": "𝑌"
+  },
+  "\\MiZ": {
+    "body": "𝑍",
+    "description": "𝑍"
+  },
+  "\\Mia": {
+    "body": "𝑎",
+    "description": "𝑎"
+  },
+  "\\Mib": {
+    "body": "𝑏",
+    "description": "𝑏"
+  },
+  "\\Mic": {
+    "body": "𝑐",
+    "description": "𝑐"
+  },
+  "\\Mid": {
+    "body": "𝑑",
+    "description": "𝑑"
+  },
+  "\\Mie": {
+    "body": "𝑒",
+    "description": "𝑒"
+  },
+  "\\Mif": {
+    "body": "𝑓",
+    "description": "𝑓"
+  },
+  "\\Mig": {
+    "body": "𝑔",
+    "description": "𝑔"
+  },
+  "\\Mii": {
+    "body": "𝑖",
+    "description": "𝑖"
+  },
+  "\\Mij": {
+    "body": "𝑗",
+    "description": "𝑗"
+  },
+  "\\Mik": {
+    "body": "𝑘",
+    "description": "𝑘"
+  },
+  "\\Mil": {
+    "body": "𝑙",
+    "description": "𝑙"
+  },
+  "\\Mim": {
+    "body": "𝑚",
+    "description": "𝑚"
+  },
+  "\\Min": {
+    "body": "𝑛",
+    "description": "𝑛"
+  },
+  "\\Mio": {
+    "body": "𝑜",
+    "description": "𝑜"
+  },
+  "\\Mip": {
+    "body": "𝑝",
+    "description": "𝑝"
+  },
+  "\\Miq": {
+    "body": "𝑞",
+    "description": "𝑞"
+  },
+  "\\Mir": {
+    "body": "𝑟",
+    "description": "𝑟"
+  },
+  "\\Mis": {
+    "body": "𝑠",
+    "description": "𝑠"
+  },
+  "\\Mit": {
+    "body": "𝑡",
+    "description": "𝑡"
+  },
+  "\\Miu": {
+    "body": "𝑢",
+    "description": "𝑢"
+  },
+  "\\Miv": {
+    "body": "𝑣",
+    "description": "𝑣"
+  },
+  "\\Miw": {
+    "body": "𝑤",
+    "description": "𝑤"
+  },
+  "\\Mix": {
+    "body": "𝑥",
+    "description": "𝑥"
+  },
+  "\\Miy": {
+    "body": "𝑦",
+    "description": "𝑦"
+  },
+  "\\Miz": {
+    "body": "𝑧",
+    "description": "𝑧"
+  },
+  "\\N": {
+    "body": "ℕ",
+    "description": "ℕ"
+  },
+  "\\Nat": {
+    "body": "ℕ",
+    "description": "ℕ"
+  },
+  "\\Nu": {
+    "body": "Ν",
+    "description": "Ν"
+  },
+  "\\O": {
+    "body": "Ø",
+    "description": "Ø"
+  },
+  "\\O*": {
+    "body": "⍟",
+    "description": "⍟"
+  },
+  "\\O+": {
+    "body": "⨁",
+    "description": "⨁"
+  },
+  "\\O.": {
+    "body": "⨀",
+    "description": "⨀"
+  },
+  "\\OE": {
+    "body": "Œ",
+    "description": "Œ"
+  },
+  "\\Omega": {
+    "body": "Ω",
+    "description": "Ω"
+  },
+  "\\Omicron": {
+    "body": "Ο",
+    "description": "Ο"
+  },
+  "\\Or": {
+    "body": "⋁",
+    "description": "⋁"
+  },
+  "\\Ox": {
+    "body": "⨂",
+    "description": "⨂"
+  },
+  "\\P": {
+    "body": "Π",
+    "description": "Π"
+  },
+  "\\P0": {
+    "body": "Π₀",
+    "description": "Π₀"
+  },
+  "\\P_0": {
+    "body": "Π₀",
+    "description": "Π₀"
+  },
+  "\\Phi": {
+    "body": "Φ",
+    "description": "Φ"
+  },
+  "\\Pi": {
+    "body": "Π",
+    "description": "Π"
+  },
+  "\\Pi0": {
+    "body": "Π₀",
+    "description": "Π₀"
+  },
+  "\\Pi_0": {
+    "body": "Π₀",
+    "description": "Π₀"
+  },
+  "\\Psi": {
+    "body": "Ψ",
+    "description": "Ψ"
+  },
+  "\\Q": {
+    "body": "ℚ",
+    "description": "ℚ"
+  },
+  "\\R": {
+    "body": "ℝ",
+    "description": "ℝ"
+  },
+  "\\R>=0": {
+    "body": "ℝ≥0",
+    "description": "ℝ≥0"
+  },
+  "\\Rat": {
+    "body": "ℚ",
+    "description": "ℚ"
+  },
+  "\\Re": {
+    "body": "ℜ",
+    "description": "ℜ"
+  },
+  "\\Real": {
+    "body": "ℝ",
+    "description": "ℝ"
+  },
+  "\\Rge0": {
+    "body": "ℝ≥0",
+    "description": "ℝ≥0"
+  },
+  "\\Rho": {
+    "body": "Ρ",
+    "description": "Ρ"
+  },
+  "\\Rightarrow": {
+    "body": "⇒",
+    "description": "⇒"
+  },
+  "\\Rrightarrow": {
+    "body": "⇛",
+    "description": "⇛"
+  },
+  "\\Rsh": {
+    "body": "↱",
+    "description": "↱"
+  },
+  "\\S": {
+    "body": "Σ",
+    "description": "Σ"
+  },
+  "\\Sampi": {
+    "body": "Ϡ",
+    "description": "Ϡ"
+  },
+  "\\San": {
+    "body": "Ϻ",
+    "description": "Ϻ"
+  },
+  "\\Shei": {
+    "body": "Ϣ",
+    "description": "Ϣ"
+  },
+  "\\Shima": {
+    "body": "Ϭ",
+    "description": "Ϭ"
+  },
+  "\\Sho": {
+    "body": "Ϸ",
+    "description": "Ϸ"
+  },
+  "\\Sigma": {
+    "body": "Σ",
+    "description": "Σ"
+  },
+  "\\Smiley": {
+    "body": "☺",
+    "description": "☺"
+  },
+  "\\Sqcap": {
+    "body": "⨅",
+    "description": "⨅"
+  },
+  "\\Sqcup": {
+    "body": "⨆",
+    "description": "⨆"
+  },
+  "\\Stigma": {
+    "body": "Ϛ",
+    "description": "Ϛ"
+  },
+  "\\Subset": {
+    "body": "⋐",
+    "description": "⋐"
+  },
+  "\\Sup": {
+    "body": "⨆",
+    "description": "⨆"
+  },
+  "\\Supset": {
+    "body": "⋑",
+    "description": "⋑"
+  },
+  "\\TH": {
+    "body": "Þ",
+    "description": "Þ"
+  },
+  "\\Tau": {
+    "body": "Τ",
+    "description": "Τ"
+  },
+  "\\Tb": {
+    "body": "◀",
+    "description": "◀"
+  },
+  "\\Theta": {
+    "body": "Θ",
+    "description": "Θ"
+  },
+  "\\Tr": {
+    "body": "◀",
+    "description": "◀"
+  },
+  "\\Tw": {
+    "body": "◁",
+    "description": "◁"
+  },
+  "\\U": {
+    "body": "⋃",
+    "description": "⋃"
+  },
+  "\\U+": {
+    "body": "⨄",
+    "description": "⨄"
+  },
+  "\\U.": {
+    "body": "⨃",
+    "description": "⨃"
+  },
+  "\\U0": {
+    "body": "⋃₀",
+    "description": "⋃₀"
+  },
+  "\\Un": {
+    "body": "⋃",
+    "description": "⋃"
+  },
+  "\\Union": {
+    "body": "⋃",
+    "description": "⋃"
+  },
+  "\\Uparrow": {
+    "body": "⇑",
+    "description": "⇑"
+  },
+  "\\Updownarrow": {
+    "body": "⇕",
+    "description": "⇕"
+  },
+  "\\Upsilon": {
+    "body": "Υ",
+    "description": "Υ"
+  },
+  "\\Vdash": {
+    "body": "⊩",
+    "description": "⊩"
+  },
+  "\\Vert": {
+    "body": "‖",
+    "description": "‖"
+  },
+  "\\Vvdash": {
+    "body": "⊪",
+    "description": "⊪"
+  },
+  "\\X": {
+    "body": "⨯",
+    "description": "⨯"
+  },
+  "\\Xi": {
+    "body": "Ξ",
+    "description": "Ξ"
+  },
+  "\\Yot": {
+    "body": "Ϳ",
+    "description": "Ϳ"
+  },
+  "\\Z": {
+    "body": "ℤ",
+    "description": "ℤ"
+  },
+  "\\Zeta": {
+    "body": "Ζ",
+    "description": "Ζ"
+  },
+  "\\Zsqrt": {
+    "body": "ℤ√",
+    "description": "ℤ√"
+  },
+  "\\[-": {
+    "body": "⁅",
+    "description": "⁅"
+  },
+  "\\[--]": {
+    "body": "⁅$0⁆",
+    "description": "⁅⁆"
+  },
+  "\\[[": {
+    "body": "⟦",
+    "description": "⟦"
+  },
+  "\\[[]]": {
+    "body": "⟦$0⟧",
+    "description": "⟦⟧"
+  },
+  "\\[]": {
+    "body": "[$0]",
+    "description": "[]"
+  },
+  "\\[]_": {
+    "body": "[$0]_",
+    "description": "[]_"
+  },
+  "\\])": {
+    "body": "⟯",
+    "description": "⟯"
+  },
+  "\\]]": {
+    "body": "⟧",
+    "description": "⟧"
+  },
+  "\\^(": {
+    "body": "⁽",
+    "description": "⁽"
+  },
+  "\\^()": {
+    "body": "⁽$0⁾",
+    "description": "⁽⁾"
+  },
+  "\\^)": {
+    "body": "⁾",
+    "description": "⁾"
+  },
+  "\\^+": {
+    "body": "⁺",
+    "description": "⁺"
+  },
+  "\\^-": {
+    "body": "⁻",
+    "description": "⁻"
+  },
+  "\\^-1": {
+    "body": "⁻¹",
+    "description": "⁻¹"
+  },
+  "\\^0": {
+    "body": "⁰",
+    "description": "⁰"
+  },
+  "\\^1": {
+    "body": "¹",
+    "description": "¹"
+  },
+  "\\^2": {
+    "body": "²",
+    "description": "²"
+  },
+  "\\^3": {
+    "body": "³",
+    "description": "³"
+  },
+  "\\^4": {
+    "body": "⁴",
+    "description": "⁴"
+  },
+  "\\^5": {
+    "body": "⁵",
+    "description": "⁵"
+  },
+  "\\^6": {
+    "body": "⁶",
+    "description": "⁶"
+  },
+  "\\^7": {
+    "body": "⁷",
+    "description": "⁷"
+  },
+  "\\^8": {
+    "body": "⁸",
+    "description": "⁸"
+  },
+  "\\^9": {
+    "body": "⁹",
+    "description": "⁹"
+  },
+  "\\^=": {
+    "body": "⁼",
+    "description": "⁼"
+  },
+  "\\^A": {
+    "body": "ᴬ",
+    "description": "ᴬ"
+  },
+  "\\^Ae": {
+    "body": "ᴭ",
+    "description": "ᴭ"
+  },
+  "\\^B": {
+    "body": "ᴮ",
+    "description": "ᴮ"
+  },
+  "\\^Bbarred": {
+    "body": "ᴯ",
+    "description": "ᴯ"
+  },
+  "\\^D": {
+    "body": "ᴰ",
+    "description": "ᴰ"
+  },
+  "\\^E": {
+    "body": "ᴱ",
+    "description": "ᴱ"
+  },
+  "\\^Ereversed": {
+    "body": "ᴲ",
+    "description": "ᴲ"
+  },
+  "\\^G": {
+    "body": "ᴳ",
+    "description": "ᴳ"
+  },
+  "\\^H": {
+    "body": "ᴴ",
+    "description": "ᴴ"
+  },
+  "\\^Hstroke": {
+    "body": "ꟸ",
+    "description": "ꟸ"
+  },
+  "\\^I": {
+    "body": "ᴵ",
+    "description": "ᴵ"
+  },
+  "\\^Ismall": {
+    "body": "ᶦ",
+    "description": "ᶦ"
+  },
+  "\\^Istroke": {
+    "body": "ᶧ",
+    "description": "ᶧ"
+  },
+  "\\^J": {
+    "body": "ᴶ",
+    "description": "ᴶ"
+  },
+  "\\^K": {
+    "body": "ᴷ",
+    "description": "ᴷ"
+  },
+  "\\^L": {
+    "body": "ᴸ",
+    "description": "ᴸ"
+  },
+  "\\^Lsmall": {
+    "body": "ᶫ",
+    "description": "ᶫ"
+  },
+  "\\^M": {
+    "body": "ᴹ",
+    "description": "ᴹ"
+  },
+  "\\^N": {
+    "body": "ᴺ",
+    "description": "ᴺ"
+  },
+  "\\^Nreversed": {
+    "body": "ᴻ",
+    "description": "ᴻ"
+  },
+  "\\^Nsmall": {
+    "body": "ᶰ",
+    "description": "ᶰ"
+  },
+  "\\^O": {
+    "body": "ᴼ",
+    "description": "ᴼ"
+  },
+  "\\^Ou": {
+    "body": "ᴽ",
+    "description": "ᴽ"
+  },
+  "\\^P": {
+    "body": "ᴾ",
+    "description": "ᴾ"
+  },
+  "\\^R": {
+    "body": "ᴿ",
+    "description": "ᴿ"
+  },
+  "\\^Rinverted": {
+    "body": "ʶ",
+    "description": "ʶ"
+  },
+  "\\^SM": {
+    "body": "℠",
+    "description": "℠"
+  },
+  "\\^T": {
+    "body": "ᵀ",
+    "description": "ᵀ"
+  },
+  "\\^TEL": {
+    "body": "℡",
+    "description": "℡"
+  },
+  "\\^TM": {
+    "body": "™",
+    "description": "™"
+  },
+  "\\^U": {
+    "body": "ᵁ",
+    "description": "ᵁ"
+  },
+  "\\^Usmall": {
+    "body": "ᶸ",
+    "description": "ᶸ"
+  },
+  "\\^V": {
+    "body": "ⱽ",
+    "description": "ⱽ"
+  },
+  "\\^W": {
+    "body": "ᵂ",
+    "description": "ᵂ"
+  },
+  "\\^a": {
+    "body": "ᵃ",
+    "description": "ᵃ"
+  },
+  "\\^a_": {
+    "body": "ª",
+    "description": "ª"
+  },
+  "\\^ain": {
+    "body": "ᵜ",
+    "description": "ᵜ"
+  },
+  "\\^alpha": {
+    "body": "ᵅ",
+    "description": "ᵅ"
+  },
+  "\\^b": {
+    "body": "ᵇ",
+    "description": "ᵇ"
+  },
+  "\\^beta": {
+    "body": "ᵝ",
+    "description": "ᵝ"
+  },
+  "\\^bot": {
+    "body": "ᗮ",
+    "description": "ᗮ"
+  },
+  "\\^c": {
+    "body": "ᶜ",
+    "description": "ᶜ"
+  },
+  "\\^ccurl": {
+    "body": "ᶝ",
+    "description": "ᶝ"
+  },
+  "\\^chi": {
+    "body": "ᵡ",
+    "description": "ᵡ"
+  },
+  "\\^d": {
+    "body": "ᵈ",
+    "description": "ᵈ"
+  },
+  "\\^e": {
+    "body": "ᵉ",
+    "description": "ᵉ"
+  },
+  "\\^eng": {
+    "body": "ᵑ",
+    "description": "ᵑ"
+  },
+  "\\^eopen": {
+    "body": "ᵋ",
+    "description": "ᵋ"
+  },
+  "\\^ereversedopen": {
+    "body": "ᶟ",
+    "description": "ᶟ"
+  },
+  "\\^esh": {
+    "body": "ᶴ",
+    "description": "ᶴ"
+  },
+  "\\^eth": {
+    "body": "ᶞ",
+    "description": "ᶞ"
+  },
+  "\\^ezh": {
+    "body": "ᶾ",
+    "description": "ᶾ"
+  },
+  "\\^f": {
+    "body": "ᶠ",
+    "description": "ᶠ"
+  },
+  "\\^g": {
+    "body": "ᵍ",
+    "description": "ᵍ"
+  },
+  "\\^gamma": {
+    "body": "ˠ",
+    "description": "ˠ"
+  },
+  "\\^gscript": {
+    "body": "ᶢ",
+    "description": "ᶢ"
+  },
+  "\\^h": {
+    "body": "ʰ",
+    "description": "ʰ"
+  },
+  "\\^heng": {
+    "body": "ꭜ",
+    "description": "ꭜ"
+  },
+  "\\^hhook": {
+    "body": "ʱ",
+    "description": "ʱ"
+  },
+  "\\^hwithhook": {
+    "body": "ʱ",
+    "description": "ʱ"
+  },
+  "\\^i": {
+    "body": "ⁱ",
+    "description": "ⁱ"
+  },
+  "\\^iota": {
+    "body": "ᶥ",
+    "description": "ᶥ"
+  },
+  "\\^istroke": {
+    "body": "ᶤ",
+    "description": "ᶤ"
+  },
+  "\\^j": {
+    "body": "ʲ",
+    "description": "ʲ"
+  },
+  "\\^jtail": {
+    "body": "ᶨ",
+    "description": "ᶨ"
+  },
+  "\\^k": {
+    "body": "ᵏ",
+    "description": "ᵏ"
+  },
+  "\\^l": {
+    "body": "ˡ",
+    "description": "ˡ"
+  },
+  "\\^lhook": {
+    "body": "ᶪ",
+    "description": "ᶪ"
+  },
+  "\\^lretroflexhook": {
+    "body": "ᶩ",
+    "description": "ᶩ"
+  },
+  "\\^ls": {
+    "body": "ꭝ",
+    "description": "ꭝ"
+  },
+  "\\^ltilde": {
+    "body": "ꭞ",
+    "description": "ꭞ"
+  },
+  "\\^m": {
+    "body": "ᵐ",
+    "description": "ᵐ"
+  },
+  "\\^mhook": {
+    "body": "ᶬ",
+    "description": "ᶬ"
+  },
+  "\\^n": {
+    "body": "ⁿ",
+    "description": "ⁿ"
+  },
+  "\\^nlefthook": {
+    "body": "ᶮ",
+    "description": "ᶮ"
+  },
+  "\\^nretroflexhook": {
+    "body": "ᶯ",
+    "description": "ᶯ"
+  },
+  "\\^o": {
+    "body": "ᵒ",
+    "description": "ᵒ"
+  },
+  "\\^o_": {
+    "body": "º",
+    "description": "º"
+  },
+  "\\^obarred": {
+    "body": "ᶱ",
+    "description": "ᶱ"
+  },
+  "\\^obottom": {
+    "body": "ᵕ",
+    "description": "ᵕ"
+  },
+  "\\^oe": {
+    "body": "ꟹ",
+    "description": "ꟹ"
+  },
+  "\\^oopen": {
+    "body": "ᵓ",
+    "description": "ᵓ"
+  },
+  "\\^otop": {
+    "body": "ᵔ",
+    "description": "ᵔ"
+  },
+  "\\^p": {
+    "body": "ᵖ",
+    "description": "ᵖ"
+  },
+  "\\^perp": {
+    "body": "ᗮ",
+    "description": "ᗮ"
+  },
+  "\\^phi": {
+    "body": "ᶲ",
+    "description": "ᶲ"
+  },
+  "\\^r": {
+    "body": "ʳ",
+    "description": "ʳ"
+  },
+  "\\^s": {
+    "body": "ˢ",
+    "description": "ˢ"
+  },
+  "\\^schwa": {
+    "body": "ᵊ",
+    "description": "ᵊ"
+  },
+  "\\^shook": {
+    "body": "ᶳ",
+    "description": "ᶳ"
+  },
+  "\\^stop": {
+    "body": "ˤ",
+    "description": "ˤ"
+  },
+  "\\^t": {
+    "body": "ᵗ",
+    "description": "ᵗ"
+  },
+  "\\^theta": {
+    "body": "ᶿ",
+    "description": "ᶿ"
+  },
+  "\\^turneda": {
+    "body": "ᵄ",
+    "description": "ᵄ"
+  },
+  "\\^turnedae": {
+    "body": "ᵆ",
+    "description": "ᵆ"
+  },
+  "\\^turnedalpha": {
+    "body": "ᶛ",
+    "description": "ᶛ"
+  },
+  "\\^turnede": {
+    "body": "ᵌ",
+    "description": "ᵌ"
+  },
+  "\\^turnedh": {
+    "body": "ᶣ",
+    "description": "ᶣ"
+  },
+  "\\^turnedi": {
+    "body": "ᵎ",
+    "description": "ᵎ"
+  },
+  "\\^turnedm": {
+    "body": "ᵚ",
+    "description": "ᵚ"
+  },
+  "\\^turnedmleg": {
+    "body": "ᶭ",
+    "description": "ᶭ"
+  },
+  "\\^turnedr": {
+    "body": "ʴ",
+    "description": "ʴ"
+  },
+  "\\^turnedrhook": {
+    "body": "ʵ",
+    "description": "ʵ"
+  },
+  "\\^turnedrwithhook": {
+    "body": "ʵ",
+    "description": "ʵ"
+  },
+  "\\^turnedv": {
+    "body": "ᶺ",
+    "description": "ᶺ"
+  },
+  "\\^twithpalatalhook": {
+    "body": "ᶵ",
+    "description": "ᶵ"
+  },
+  "\\^u": {
+    "body": "ᵘ",
+    "description": "ᵘ"
+  },
+  "\\^ubar": {
+    "body": "ᶶ",
+    "description": "ᶶ"
+  },
+  "\\^uhook": {
+    "body": "ꭟ",
+    "description": "ꭟ"
+  },
+  "\\^upsilon": {
+    "body": "ᶷ",
+    "description": "ᶷ"
+  },
+  "\\^usideways": {
+    "body": "ᵙ",
+    "description": "ᵙ"
+  },
+  "\\^v": {
+    "body": "ᵛ",
+    "description": "ᵛ"
+  },
+  "\\^vargamma": {
+    "body": "ᵞ",
+    "description": "ᵞ"
+  },
+  "\\^varphi": {
+    "body": "ᵠ",
+    "description": "ᵠ"
+  },
+  "\\^vhook": {
+    "body": "ᶹ",
+    "description": "ᶹ"
+  },
+  "\\^w": {
+    "body": "ʷ",
+    "description": "ʷ"
+  },
+  "\\^x": {
+    "body": "ˣ",
+    "description": "ˣ"
+  },
+  "\\^y": {
+    "body": "ʸ",
+    "description": "ʸ"
+  },
+  "\\^z": {
+    "body": "ᶻ",
+    "description": "ᶻ"
+  },
+  "\\^zcurl": {
+    "body": "ᶽ",
+    "description": "ᶽ"
+  },
+  "\\^zretroflexhook": {
+    "body": "ᶼ",
+    "description": "ᶼ"
+  },
+  "\\^{A}": {
+    "body": "Â",
+    "description": "Â"
+  },
+  "\\^{E}": {
+    "body": "Ê",
+    "description": "Ê"
+  },
+  "\\^{I}": {
+    "body": "Î",
+    "description": "Î"
+  },
+  "\\^{O}": {
+    "body": "Ô",
+    "description": "Ô"
+  },
+  "\\^{U}": {
+    "body": "Û",
+    "description": "Û"
+  },
+  "\\^{a}": {
+    "body": "â",
+    "description": "â"
+  },
+  "\\^{e}": {
+    "body": "ê",
+    "description": "ê"
+  },
+  "\\^{i}": {
+    "body": "î",
+    "description": "î"
+  },
+  "\\^{o}": {
+    "body": "ô",
+    "description": "ô"
+  },
+  "\\^{u}": {
+    "body": "û",
+    "description": "û"
+  },
+  "\\_(": {
+    "body": "₍",
+    "description": "₍"
+  },
+  "\\_()": {
+    "body": "₍$0₎",
+    "description": "₍₎"
+  },
+  "\\_)": {
+    "body": "₎",
+    "description": "₎"
+  },
+  "\\_+": {
+    "body": "₊",
+    "description": "₊"
+  },
+  "\\_-": {
+    "body": "₋",
+    "description": "₋"
+  },
+  "\\_0": {
+    "body": "₀",
+    "description": "₀"
+  },
+  "\\_1": {
+    "body": "₁",
+    "description": "₁"
+  },
+  "\\_2": {
+    "body": "₂",
+    "description": "₂"
+  },
+  "\\_3": {
+    "body": "₃",
+    "description": "₃"
+  },
+  "\\_4": {
+    "body": "₄",
+    "description": "₄"
+  },
+  "\\_5": {
+    "body": "₅",
+    "description": "₅"
+  },
+  "\\_6": {
+    "body": "₆",
+    "description": "₆"
+  },
+  "\\_7": {
+    "body": "₇",
+    "description": "₇"
+  },
+  "\\_8": {
+    "body": "₈",
+    "description": "₈"
+  },
+  "\\_9": {
+    "body": "₉",
+    "description": "₉"
+  },
+  "\\_=": {
+    "body": "₌",
+    "description": "₌"
+  },
+  "\\_a": {
+    "body": "ₐ",
+    "description": "ₐ"
+  },
+  "\\_e": {
+    "body": "ₑ",
+    "description": "ₑ"
+  },
+  "\\_h": {
+    "body": "ₕ",
+    "description": "ₕ"
+  },
+  "\\_i": {
+    "body": "ᵢ",
+    "description": "ᵢ"
+  },
+  "\\_j": {
+    "body": "ⱼ",
+    "description": "ⱼ"
+  },
+  "\\_k": {
+    "body": "ₖ",
+    "description": "ₖ"
+  },
+  "\\_l": {
+    "body": "ₗ",
+    "description": "ₗ"
+  },
+  "\\_m": {
+    "body": "ₘ",
+    "description": "ₘ"
+  },
+  "\\_n": {
+    "body": "ₙ",
+    "description": "ₙ"
+  },
+  "\\_o": {
+    "body": "ₒ",
+    "description": "ₒ"
+  },
+  "\\_p": {
+    "body": "ₚ",
+    "description": "ₚ"
+  },
+  "\\_r": {
+    "body": "ᵣ",
+    "description": "ᵣ"
+  },
+  "\\_s": {
+    "body": "ₛ",
+    "description": "ₛ"
+  },
+  "\\_t": {
+    "body": "ₜ",
+    "description": "ₜ"
+  },
+  "\\_u": {
+    "body": "ᵤ",
+    "description": "ᵤ"
+  },
+  "\\_v": {
+    "body": "ᵥ",
+    "description": "ᵥ"
+  },
+  "\\_x": {
+    "body": "ₓ",
+    "description": "ₓ"
+  },
+  "\\`A": {
+    "body": "À",
+    "description": "À"
+  },
+  "\\`E": {
+    "body": "È",
+    "description": "È"
+  },
+  "\\`I": {
+    "body": "Ì",
+    "description": "Ì"
+  },
+  "\\`O": {
+    "body": "Ò",
+    "description": "Ò"
+  },
+  "\\`U": {
+    "body": "Ù",
+    "description": "Ù"
+  },
+  "\\`a": {
+    "body": "à",
+    "description": "à"
+  },
+  "\\`e": {
+    "body": "è",
+    "description": "è"
+  },
+  "\\`i": {
+    "body": "ì",
+    "description": "ì"
+  },
+  "\\`o": {
+    "body": "ò",
+    "description": "ò"
+  },
+  "\\`u": {
+    "body": "ù",
+    "description": "ù"
+  },
+  "\\a": {
+    "body": "α",
+    "description": "α"
+  },
+  "\\aa": {
+    "body": "å",
+    "description": "å"
+  },
+  "\\addopposite": {
+    "body": "ᵃᵒᵖ",
+    "description": "ᵃᵒᵖ"
+  },
+  "\\ae": {
+    "body": "æ",
+    "description": "æ"
+  },
+  "\\aeeqfun": {
+    "body": "→ₘ",
+    "description": "→ₘ"
+  },
+  "\\aleph": {
+    "body": "ℵ",
+    "description": "ℵ"
+  },
+  "\\aleph0": {
+    "body": "ℵ₀",
+    "description": "ℵ₀"
+  },
+  "\\alghom": {
+    "body": "→ₐ",
+    "description": "→ₐ"
+  },
+  "\\all": {
+    "body": "∀",
+    "description": "∀"
+  },
+  "\\all^f": {
+    "body": "∀ᶠ",
+    "description": "∀ᶠ"
+  },
+  "\\all^m": {
+    "body": "∀ᵐ",
+    "description": "∀ᵐ"
+  },
+  "\\allf": {
+    "body": "∀ᶠ",
+    "description": "∀ᶠ"
+  },
+  "\\allm": {
+    "body": "∀ᵐ",
+    "description": "∀ᵐ"
+  },
+  "\\alpha": {
+    "body": "α",
+    "description": "α"
+  },
+  "\\amalg": {
+    "body": "∐",
+    "description": "∐"
+  },
+  "\\an": {
+    "body": "∧",
+    "description": "∧"
+  },
+  "\\and": {
+    "body": "∧",
+    "description": "∧"
+  },
+  "\\and=": {
+    "body": "≙",
+    "description": "≙"
+  },
+  "\\angle": {
+    "body": "∠",
+    "description": "∠"
+  },
+  "\\angstrom": {
+    "body": "Å",
+    "description": "Å"
+  },
+  "\\aop": {
+    "body": "ᵃᵒᵖ",
+    "description": "ᵃᵒᵖ"
+  },
+  "\\apl": {
+    "body": "⌶",
+    "description": "⌶"
+  },
+  "\\approx": {
+    "body": "≈",
+    "description": "≈"
+  },
+  "\\approxeq": {
+    "body": "≊",
+    "description": "≊"
+  },
+  "\\ast": {
+    "body": "∗",
+    "description": "∗"
+  },
+  "\\asterisk": {
+    "body": "⁎",
+    "description": "⁎"
+  },
+  "\\asymp": {
+    "body": "≍",
+    "description": "≍"
+  },
+  "\\austral": {
+    "body": "₳",
+    "description": "₳"
+  },
+  "\\average": {
+    "body": "⨍",
+    "description": "⨍"
+  },
+  "\\b+": {
+    "body": "⊞",
+    "description": "⊞"
+  },
+  "\\b-": {
+    "body": "⊟",
+    "description": "⊟"
+  },
+  "\\b.": {
+    "body": "⊡",
+    "description": "⊡"
+  },
+  "\\b0": {
+    "body": "𝟘",
+    "description": "𝟘"
+  },
+  "\\b1": {
+    "body": "𝟙",
+    "description": "𝟙"
+  },
+  "\\b2": {
+    "body": "𝟚",
+    "description": "𝟚"
+  },
+  "\\b3": {
+    "body": "𝟛",
+    "description": "𝟛"
+  },
+  "\\b4": {
+    "body": "𝟜",
+    "description": "𝟜"
+  },
+  "\\b5": {
+    "body": "𝟝",
+    "description": "𝟝"
+  },
+  "\\b6": {
+    "body": "𝟞",
+    "description": "𝟞"
+  },
+  "\\b7": {
+    "body": "𝟟",
+    "description": "𝟟"
+  },
+  "\\b8": {
+    "body": "𝟠",
+    "description": "𝟠"
+  },
+  "\\b9": {
+    "body": "𝟡",
+    "description": "𝟡"
+  },
+  "\\bInter": {
+    "body": "⋂",
+    "description": "⋂"
+  },
+  "\\bUnion": {
+    "body": "⋃",
+    "description": "⋃"
+  },
+  "\\backcong": {
+    "body": "≌",
+    "description": "≌"
+  },
+  "\\backepsilon": {
+    "body": "∍",
+    "description": "∍"
+  },
+  "\\backprime": {
+    "body": "‵",
+    "description": "‵"
+  },
+  "\\backsim": {
+    "body": "∽",
+    "description": "∽"
+  },
+  "\\backsimeq": {
+    "body": "⋍",
+    "description": "⋍"
+  },
+  "\\barwedge": {
+    "body": "⊼",
+    "description": "⊼"
+  },
+  "\\bb": {
+    "body": "𝔹",
+    "description": "𝔹"
+  },
+  "\\bbA": {
+    "body": "𝔸",
+    "description": "𝔸"
+  },
+  "\\bbB": {
+    "body": "𝔹",
+    "description": "𝔹"
+  },
+  "\\bbC": {
+    "body": "ℂ",
+    "description": "ℂ"
+  },
+  "\\bbD": {
+    "body": "𝔻",
+    "description": "𝔻"
+  },
+  "\\bbE": {
+    "body": "𝔼",
+    "description": "𝔼"
+  },
+  "\\bbF": {
+    "body": "𝔽",
+    "description": "𝔽"
+  },
+  "\\bbG": {
+    "body": "𝔾",
+    "description": "𝔾"
+  },
+  "\\bbH": {
+    "body": "ℍ",
+    "description": "ℍ"
+  },
+  "\\bbI": {
+    "body": "𝕀",
+    "description": "𝕀"
+  },
+  "\\bbJ": {
+    "body": "𝕁",
+    "description": "𝕁"
+  },
+  "\\bbK": {
+    "body": "𝕂",
+    "description": "𝕂"
+  },
+  "\\bbL": {
+    "body": "𝕃",
+    "description": "𝕃"
+  },
+  "\\bbM": {
+    "body": "𝕄",
+    "description": "𝕄"
+  },
+  "\\bbN": {
+    "body": "ℕ",
+    "description": "ℕ"
+  },
+  "\\bbO": {
+    "body": "𝕆",
+    "description": "𝕆"
+  },
+  "\\bbP": {
+    "body": "ℙ",
+    "description": "ℙ"
+  },
+  "\\bbQ": {
+    "body": "ℚ",
+    "description": "ℚ"
+  },
+  "\\bbR": {
+    "body": "ℝ",
+    "description": "ℝ"
+  },
+  "\\bbS": {
+    "body": "𝕊",
+    "description": "𝕊"
+  },
+  "\\bbT": {
+    "body": "𝕋",
+    "description": "𝕋"
+  },
+  "\\bbU": {
+    "body": "𝕌",
+    "description": "𝕌"
+  },
+  "\\bbV": {
+    "body": "𝕍",
+    "description": "𝕍"
+  },
+  "\\bbW": {
+    "body": "𝕎",
+    "description": "𝕎"
+  },
+  "\\bbX": {
+    "body": "𝕏",
+    "description": "𝕏"
+  },
+  "\\bbY": {
+    "body": "𝕐",
+    "description": "𝕐"
+  },
+  "\\bbZ": {
+    "body": "ℤ",
+    "description": "ℤ"
+  },
+  "\\bba": {
+    "body": "𝕒",
+    "description": "𝕒"
+  },
+  "\\bbb": {
+    "body": "𝕓",
+    "description": "𝕓"
+  },
+  "\\bbc": {
+    "body": "𝕔",
+    "description": "𝕔"
+  },
+  "\\bbd": {
+    "body": "𝕕",
+    "description": "𝕕"
+  },
+  "\\bbe": {
+    "body": "𝕖",
+    "description": "𝕖"
+  },
+  "\\bbf": {
+    "body": "𝕗",
+    "description": "𝕗"
+  },
+  "\\bbg": {
+    "body": "𝕘",
+    "description": "𝕘"
+  },
+  "\\bbh": {
+    "body": "𝕙",
+    "description": "𝕙"
+  },
+  "\\bbi": {
+    "body": "𝕚",
+    "description": "𝕚"
+  },
+  "\\bbj": {
+    "body": "𝕛",
+    "description": "𝕛"
+  },
+  "\\bbk": {
+    "body": "𝕜",
+    "description": "𝕜"
+  },
+  "\\bbl": {
+    "body": "𝕝",
+    "description": "𝕝"
+  },
+  "\\bbm": {
+    "body": "𝕞",
+    "description": "𝕞"
+  },
+  "\\bbn": {
+    "body": "𝕟",
+    "description": "𝕟"
+  },
+  "\\bbo": {
+    "body": "𝕠",
+    "description": "𝕠"
+  },
+  "\\bbp": {
+    "body": "𝕡",
+    "description": "𝕡"
+  },
+  "\\bbq": {
+    "body": "𝕢",
+    "description": "𝕢"
+  },
+  "\\bbr": {
+    "body": "𝕣",
+    "description": "𝕣"
+  },
+  "\\bbs": {
+    "body": "𝕤",
+    "description": "𝕤"
+  },
+  "\\bbt": {
+    "body": "𝕥",
+    "description": "𝕥"
+  },
+  "\\bbu": {
+    "body": "𝕦",
+    "description": "𝕦"
+  },
+  "\\bbv": {
+    "body": "𝕧",
+    "description": "𝕧"
+  },
+  "\\bbw": {
+    "body": "𝕨",
+    "description": "𝕨"
+  },
+  "\\bbx": {
+    "body": "𝕩",
+    "description": "𝕩"
+  },
+  "\\bby": {
+    "body": "𝕪",
+    "description": "𝕪"
+  },
+  "\\bbz": {
+    "body": "𝕫",
+    "description": "𝕫"
+  },
+  "\\bc": {
+    "body": "ℂ",
+    "description": "ℂ"
+  },
+  "\\be": {
+    "body": "β",
+    "description": "β"
+  },
+  "\\because": {
+    "body": "∵",
+    "description": "∵"
+  },
+  "\\beta": {
+    "body": "β",
+    "description": "β"
+  },
+  "\\beth": {
+    "body": "ℶ",
+    "description": "ℶ"
+  },
+  "\\between": {
+    "body": "≬",
+    "description": "≬"
+  },
+  "\\bfA": {
+    "body": "𝐀",
+    "description": "𝐀"
+  },
+  "\\bfB": {
+    "body": "𝐁",
+    "description": "𝐁"
+  },
+  "\\bfC": {
+    "body": "𝐂",
+    "description": "𝐂"
+  },
+  "\\bfD": {
+    "body": "𝐃",
+    "description": "𝐃"
+  },
+  "\\bfE": {
+    "body": "𝐄",
+    "description": "𝐄"
+  },
+  "\\bfF": {
+    "body": "𝐅",
+    "description": "𝐅"
+  },
+  "\\bfG": {
+    "body": "𝐆",
+    "description": "𝐆"
+  },
+  "\\bfH": {
+    "body": "𝐇",
+    "description": "𝐇"
+  },
+  "\\bfI": {
+    "body": "𝐈",
+    "description": "𝐈"
+  },
+  "\\bfJ": {
+    "body": "𝐉",
+    "description": "𝐉"
+  },
+  "\\bfK": {
+    "body": "𝐊",
+    "description": "𝐊"
+  },
+  "\\bfL": {
+    "body": "𝐋",
+    "description": "𝐋"
+  },
+  "\\bfM": {
+    "body": "𝐌",
+    "description": "𝐌"
+  },
+  "\\bfN": {
+    "body": "𝐍",
+    "description": "𝐍"
+  },
+  "\\bfO": {
+    "body": "𝐎",
+    "description": "𝐎"
+  },
+  "\\bfP": {
+    "body": "𝐏",
+    "description": "𝐏"
+  },
+  "\\bfQ": {
+    "body": "𝐐",
+    "description": "𝐐"
+  },
+  "\\bfR": {
+    "body": "𝐑",
+    "description": "𝐑"
+  },
+  "\\bfS": {
+    "body": "𝐒",
+    "description": "𝐒"
+  },
+  "\\bfT": {
+    "body": "𝐓",
+    "description": "𝐓"
+  },
+  "\\bfU": {
+    "body": "𝐔",
+    "description": "𝐔"
+  },
+  "\\bfV": {
+    "body": "𝐕",
+    "description": "𝐕"
+  },
+  "\\bfW": {
+    "body": "𝐖",
+    "description": "𝐖"
+  },
+  "\\bfX": {
+    "body": "𝐗",
+    "description": "𝐗"
+  },
+  "\\bfY": {
+    "body": "𝐘",
+    "description": "𝐘"
+  },
+  "\\bfZ": {
+    "body": "𝐙",
+    "description": "𝐙"
+  },
+  "\\bfa": {
+    "body": "𝐚",
+    "description": "𝐚"
+  },
+  "\\bfb": {
+    "body": "𝐛",
+    "description": "𝐛"
+  },
+  "\\bfc": {
+    "body": "𝐜",
+    "description": "𝐜"
+  },
+  "\\bfd": {
+    "body": "𝐝",
+    "description": "𝐝"
+  },
+  "\\bfe": {
+    "body": "𝐞",
+    "description": "𝐞"
+  },
+  "\\bff": {
+    "body": "𝐟",
+    "description": "𝐟"
+  },
+  "\\bfg": {
+    "body": "𝐠",
+    "description": "𝐠"
+  },
+  "\\bfh": {
+    "body": "𝐡",
+    "description": "𝐡"
+  },
+  "\\bfi": {
+    "body": "𝐢",
+    "description": "𝐢"
+  },
+  "\\bfj": {
+    "body": "𝐣",
+    "description": "𝐣"
+  },
+  "\\bfk": {
+    "body": "𝐤",
+    "description": "𝐤"
+  },
+  "\\bfl": {
+    "body": "𝐥",
+    "description": "𝐥"
+  },
+  "\\bfm": {
+    "body": "𝐦",
+    "description": "𝐦"
+  },
+  "\\bfn": {
+    "body": "𝐧",
+    "description": "𝐧"
+  },
+  "\\bfo": {
+    "body": "𝐨",
+    "description": "𝐨"
+  },
+  "\\bfp": {
+    "body": "𝐩",
+    "description": "𝐩"
+  },
+  "\\bfq": {
+    "body": "𝐪",
+    "description": "𝐪"
+  },
+  "\\bfr": {
+    "body": "𝐫",
+    "description": "𝐫"
+  },
+  "\\bfs": {
+    "body": "𝐬",
+    "description": "𝐬"
+  },
+  "\\bft": {
+    "body": "𝐭",
+    "description": "𝐭"
+  },
+  "\\bfu": {
+    "body": "𝐮",
+    "description": "𝐮"
+  },
+  "\\bfv": {
+    "body": "𝐯",
+    "description": "𝐯"
+  },
+  "\\bfw": {
+    "body": "𝐰",
+    "description": "𝐰"
+  },
+  "\\bfx": {
+    "body": "𝐱",
+    "description": "𝐱"
+  },
+  "\\bfy": {
+    "body": "𝐲",
+    "description": "𝐲"
+  },
+  "\\bfz": {
+    "body": "𝐳",
+    "description": "𝐳"
+  },
+  "\\bigcap": {
+    "body": "⋂",
+    "description": "⋂"
+  },
+  "\\bigcirc": {
+    "body": "◯",
+    "description": "◯"
+  },
+  "\\bigcoprod": {
+    "body": "∐",
+    "description": "∐"
+  },
+  "\\bigcup": {
+    "body": "⋃",
+    "description": "⋃"
+  },
+  "\\bigglb": {
+    "body": "⨅",
+    "description": "⨅"
+  },
+  "\\biginf": {
+    "body": "⨅",
+    "description": "⨅"
+  },
+  "\\bigjoin": {
+    "body": "⨆",
+    "description": "⨆"
+  },
+  "\\biglub": {
+    "body": "⨆",
+    "description": "⨆"
+  },
+  "\\bigmeet": {
+    "body": "⨅",
+    "description": "⨅"
+  },
+  "\\bigsolidus": {
+    "body": "⧸",
+    "description": "⧸"
+  },
+  "\\bigsqcap": {
+    "body": "⨅",
+    "description": "⨅"
+  },
+  "\\bigsqcup": {
+    "body": "⨆",
+    "description": "⨆"
+  },
+  "\\bigstar": {
+    "body": "★",
+    "description": "★"
+  },
+  "\\bigsup": {
+    "body": "⨆",
+    "description": "⨆"
+  },
+  "\\bigtriangledown": {
+    "body": "▽",
+    "description": "▽"
+  },
+  "\\bigtriangleup": {
+    "body": "△",
+    "description": "△"
+  },
+  "\\bigvee": {
+    "body": "⋁",
+    "description": "⋁"
+  },
+  "\\bigwedge": {
+    "body": "⋀",
+    "description": "⋀"
+  },
+  "\\bihimp": {
+    "body": "⇔",
+    "description": "⇔"
+  },
+  "\\biohazard": {
+    "body": "☣",
+    "description": "☣"
+  },
+  "\\blacklozenge": {
+    "body": "✦",
+    "description": "✦"
+  },
+  "\\blacksmiley": {
+    "body": "☻",
+    "description": "☻"
+  },
+  "\\blacksquare": {
+    "body": "▪",
+    "description": "▪"
+  },
+  "\\blacktriangle": {
+    "body": "▴",
+    "description": "▴"
+  },
+  "\\blacktriangledown": {
+    "body": "▾",
+    "description": "▾"
+  },
+  "\\blacktriangleleft": {
+    "body": "◂",
+    "description": "◂"
+  },
+  "\\blacktriangleright": {
+    "body": "▸",
+    "description": "▸"
+  },
+  "\\bn": {
+    "body": "ℕ",
+    "description": "ℕ"
+  },
+  "\\bot": {
+    "body": "⊥",
+    "description": "⊥"
+  },
+  "\\boundedcontinuousfunction": {
+    "body": "→ᵇ",
+    "description": "→ᵇ"
+  },
+  "\\bowtie": {
+    "body": "⋈",
+    "description": "⋈"
+  },
+  "\\boxmid": {
+    "body": "◫",
+    "description": "◫"
+  },
+  "\\boxminus": {
+    "body": "⊟",
+    "description": "⊟"
+  },
+  "\\boxplus": {
+    "body": "⊞",
+    "description": "⊞"
+  },
+  "\\boxtimes": {
+    "body": "⊠",
+    "description": "⊠"
+  },
+  "\\bp": {
+    "body": "ℙ",
+    "description": "ℙ"
+  },
+  "\\bq": {
+    "body": "ℚ",
+    "description": "ℚ"
+  },
+  "\\br": {
+    "body": "ℝ",
+    "description": "ℝ"
+  },
+  "\\bracketl": {
+    "body": "⁅",
+    "description": "⁅"
+  },
+  "\\bracketr": {
+    "body": "⁆",
+    "description": "⁆"
+  },
+  "\\brokenbar": {
+    "body": "¦",
+    "description": "¦"
+  },
+  "\\bsum": {
+    "body": "⅀",
+    "description": "⅀"
+  },
+  "\\bu": {
+    "body": "•",
+    "description": "•"
+  },
+  "\\bub": {
+    "body": "•",
+    "description": "•"
+  },
+  "\\bumpeq": {
+    "body": "≏",
+    "description": "≏"
+  },
+  "\\but": {
+    "body": "‣",
+    "description": "‣"
+  },
+  "\\buw": {
+    "body": "◦",
+    "description": "◦"
+  },
+  "\\bx": {
+    "body": "⊠",
+    "description": "⊠"
+  },
+  "\\bz": {
+    "body": "ℤ",
+    "description": "ℤ"
+  },
+  "\\c": {
+    "body": "χ",
+    "description": "χ"
+  },
+  "\\cC": {
+    "body": "Ç",
+    "description": "Ç"
+  },
+  "\\cap": {
+    "body": "∩",
+    "description": "∩"
+  },
+  "\\caution": {
+    "body": "☡",
+    "description": "☡"
+  },
+  "\\cc": {
+    "body": "ç",
+    "description": "ç"
+  },
+  "\\cdot": {
+    "body": "·",
+    "description": "·"
+  },
+  "\\cdots": {
+    "body": "⋯",
+    "description": "⋯"
+  },
+  "\\ce": {
+    "body": "ȩ",
+    "description": "ȩ"
+  },
+  "\\cedi": {
+    "body": "₵",
+    "description": "₵"
+  },
+  "\\ceil": {
+    "body": "⌈$0⌉",
+    "description": "⌈⌉"
+  },
+  "\\celsius": {
+    "body": "℃",
+    "description": "℃"
+  },
+  "\\cent": {
+    "body": "¢",
+    "description": "¢"
+  },
+  "\\centerdot": {
+    "body": "·",
+    "description": "·"
+  },
+  "\\ch": {
+    "body": "χ",
+    "description": "χ"
+  },
+  "\\checkmark": {
+    "body": "✓",
+    "description": "✓"
+  },
+  "\\chi": {
+    "body": "χ",
+    "description": "χ"
+  },
+  "\\ci": {
+    "body": "●",
+    "description": "●"
+  },
+  "\\ci.": {
+    "body": "◎",
+    "description": "◎"
+  },
+  "\\ci..": {
+    "body": "◌",
+    "description": "◌"
+  },
+  "\\ciO": {
+    "body": "◯",
+    "description": "◯"
+  },
+  "\\cib": {
+    "body": "●",
+    "description": "●"
+  },
+  "\\circ": {
+    "body": "∘",
+    "description": "∘"
+  },
+  "\\circeq": {
+    "body": "≗",
+    "description": "≗"
+  },
+  "\\circlearrowleft": {
+    "body": "↺",
+    "description": "↺"
+  },
+  "\\circlearrowright": {
+    "body": "↻",
+    "description": "↻"
+  },
+  "\\circledR": {
+    "body": "®",
+    "description": "®"
+  },
+  "\\circledS": {
+    "body": "Ⓢ",
+    "description": "Ⓢ"
+  },
+  "\\circledast": {
+    "body": "⊛",
+    "description": "⊛"
+  },
+  "\\circledcirc": {
+    "body": "⊚",
+    "description": "⊚"
+  },
+  "\\circleddash": {
+    "body": "⊝",
+    "description": "⊝"
+  },
+  "\\ciw": {
+    "body": "○",
+    "description": "○"
+  },
+  "\\cl": {
+    "body": "⌞",
+    "description": "⌞"
+  },
+  "\\clL": {
+    "body": "⌊",
+    "description": "⌊"
+  },
+  "\\clR": {
+    "body": "⌋",
+    "description": "⌋"
+  },
+  "\\cll": {
+    "body": "⌞",
+    "description": "⌞"
+  },
+  "\\clr": {
+    "body": "⌟",
+    "description": "⌟"
+  },
+  "\\clubsuit": {
+    "body": "♣",
+    "description": "♣"
+  },
+  "\\coe": {
+    "body": "↑",
+    "description": "↑"
+  },
+  "\\colon": {
+    "body": "₡",
+    "description": "₡"
+  },
+  "\\coloneq": {
+    "body": "≔",
+    "description": "≔"
+  },
+  "\\com": {
+    "body": "ℂ",
+    "description": "ℂ"
+  },
+  "\\comp": {
+    "body": "∘",
+    "description": "∘"
+  },
+  "\\compl": {
+    "body": "ᶜ",
+    "description": "ᶜ"
+  },
+  "\\complement": {
+    "body": "ᶜ",
+    "description": "ᶜ"
+  },
+  "\\complementprefix": {
+    "body": "∁",
+    "description": "∁"
+  },
+  "\\con": {
+    "body": "⬝",
+    "description": "⬝"
+  },
+  "\\cong": {
+    "body": "≅",
+    "description": "≅"
+  },
+  "\\construction": {
+    "body": "🚧",
+    "description": "🚧"
+  },
+  "\\coprod": {
+    "body": "⨿",
+    "description": "⨿"
+  },
+  "\\copyright": {
+    "body": "©",
+    "description": "©"
+  },
+  "\\covby": {
+    "body": "⋖",
+    "description": "⋖"
+  },
+  "\\covers": {
+    "body": "⋖",
+    "description": "⋖"
+  },
+  "\\crossproduct": {
+    "body": "⨯",
+    "description": "⨯"
+  },
+  "\\cruzeiro": {
+    "body": "₢",
+    "description": "₢"
+  },
+  "\\cu": {
+    "body": "⌜",
+    "description": "⌜"
+  },
+  "\\cuL": {
+    "body": "⌈",
+    "description": "⌈"
+  },
+  "\\cuR": {
+    "body": "⌉",
+    "description": "⌉"
+  },
+  "\\cul": {
+    "body": "⌜",
+    "description": "⌜"
+  },
+  "\\cup": {
+    "body": "∪",
+    "description": "∪"
+  },
+  "\\cur": {
+    "body": "⌝",
+    "description": "⌝"
+  },
+  "\\curlyeqprec": {
+    "body": "⋞",
+    "description": "⋞"
+  },
+  "\\curlyeqsucc": {
+    "body": "⋟",
+    "description": "⋟"
+  },
+  "\\curlypreceq": {
+    "body": "≼",
+    "description": "≼"
+  },
+  "\\curlyvee": {
+    "body": "⋎",
+    "description": "⋎"
+  },
+  "\\curlywedge": {
+    "body": "⋏",
+    "description": "⋏"
+  },
+  "\\currency": {
+    "body": "¤",
+    "description": "¤"
+  },
+  "\\curvearrowleft": {
+    "body": "↶",
+    "description": "↶"
+  },
+  "\\curvearrowright": {
+    "body": "↷",
+    "description": "↷"
+  },
+  "\\d": {
+    "body": "↓",
+    "description": "↓"
+  },
+  "\\d-": {
+    "body": "↓",
+    "description": "↓"
+  },
+  "\\d-2": {
+    "body": "⇊",
+    "description": "⇊"
+  },
+  "\\d-u-": {
+    "body": "⇵",
+    "description": "⇵"
+  },
+  "\\d-|": {
+    "body": "↧",
+    "description": "↧"
+  },
+  "\\d=": {
+    "body": "⇓",
+    "description": "⇓"
+  },
+  "\\d==": {
+    "body": "⟱",
+    "description": "⟱"
+  },
+  "\\dag": {
+    "body": "†",
+    "description": "†"
+  },
+  "\\dagger": {
+    "body": "†",
+    "description": "†"
+  },
+  "\\daleth": {
+    "body": "ℸ",
+    "description": "ℸ"
+  },
+  "\\dashv": {
+    "body": "⊣",
+    "description": "⊣"
+  },
+  "\\dd-": {
+    "body": "↡",
+    "description": "↡"
+  },
+  "\\ddag": {
+    "body": "‡",
+    "description": "‡"
+  },
+  "\\ddagger": {
+    "body": "‡",
+    "description": "‡"
+  },
+  "\\ddots": {
+    "body": "⋱",
+    "description": "⋱"
+  },
+  "\\de": {
+    "body": "δ",
+    "description": "δ"
+  },
+  "\\def=": {
+    "body": "≝",
+    "description": "≝"
+  },
+  "\\defs": {
+    "body": "≙",
+    "description": "≙"
+  },
+  "\\degree": {
+    "body": "°",
+    "description": "°"
+  },
+  "\\dei": {
+    "body": "ϯ",
+    "description": "ϯ"
+  },
+  "\\delta": {
+    "body": "δ",
+    "description": "δ"
+  },
+  "\\dfinsupp": {
+    "body": "→ₚ",
+    "description": "→ₚ"
+  },
+  "\\dh": {
+    "body": "ð",
+    "description": "ð"
+  },
+  "\\di": {
+    "body": "◆",
+    "description": "◆"
+  },
+  "\\di.": {
+    "body": "◈",
+    "description": "◈"
+  },
+  "\\diameter": {
+    "body": "⌀",
+    "description": "⌀"
+  },
+  "\\diamond": {
+    "body": "⋄",
+    "description": "⋄"
+  },
+  "\\diamondsuit": {
+    "body": "♢",
+    "description": "♢"
+  },
+  "\\dib": {
+    "body": "◆",
+    "description": "◆"
+  },
+  "\\die": {
+    "body": "⚀",
+    "description": "⚀"
+  },
+  "\\digamma": {
+    "body": "ϝ",
+    "description": "ϝ"
+  },
+  "\\directsum": {
+    "body": "⨁",
+    "description": "⨁"
+  },
+  "\\div": {
+    "body": "÷",
+    "description": "÷"
+  },
+  "\\divideontimes": {
+    "body": "⋇",
+    "description": "⋇"
+  },
+  "\\division": {
+    "body": "÷",
+    "description": "÷"
+  },
+  "\\diw": {
+    "body": "◇",
+    "description": "◇"
+  },
+  "\\dl": {
+    "body": "↙",
+    "description": "↙"
+  },
+  "\\dl-": {
+    "body": "↙",
+    "description": "↙"
+  },
+  "\\dl=": {
+    "body": "⇙",
+    "description": "⇙"
+  },
+  "\\dong": {
+    "body": "₫",
+    "description": "₫"
+  },
+  "\\dot": {
+    "body": "·",
+    "description": "·"
+  },
+  "\\doteq": {
+    "body": "≐",
+    "description": "≐"
+  },
+  "\\doteqdot": {
+    "body": "≑",
+    "description": "≑"
+  },
+  "\\dotplus": {
+    "body": "∔",
+    "description": "∔"
+  },
+  "\\dotsquare": {
+    "body": "⊡",
+    "description": "⊡"
+  },
+  "\\downarrow": {
+    "body": "↓",
+    "description": "↓"
+  },
+  "\\downdownarrows": {
+    "body": "⇊",
+    "description": "⇊"
+  },
+  "\\downleftharpoon": {
+    "body": "⇃",
+    "description": "⇃"
+  },
+  "\\downrightharpoon": {
+    "body": "⇂",
+    "description": "⇂"
+  },
+  "\\dr": {
+    "body": "↘",
+    "description": "↘"
+  },
+  "\\dr-": {
+    "body": "↘",
+    "description": "↘"
+  },
+  "\\dr=": {
+    "body": "⇘",
+    "description": "⇘"
+  },
+  "\\drachma": {
+    "body": "₯",
+    "description": "₯"
+  },
+  "\\dvd": {
+    "body": "∣",
+    "description": "∣"
+  },
+  "\\dz": {
+    "body": "↯",
+    "description": "↯"
+  },
+  "\\e": {
+    "body": "ε",
+    "description": "ε"
+  },
+  "\\ell": {
+    "body": "ℓ",
+    "description": "ℓ"
+  },
+  "\\em": {
+    "body": "—",
+    "description": "—"
+  },
+  "\\empty": {
+    "body": "∅",
+    "description": "∅"
+  },
+  "\\emptyset": {
+    "body": "∅",
+    "description": "∅"
+  },
+  "\\en": {
+    "body": "–",
+    "description": "–"
+  },
+  "\\enat": {
+    "body": "ℕ∞",
+    "description": "ℕ∞"
+  },
+  "\\ennreal": {
+    "body": "ℝ≥0∞",
+    "description": "ℝ≥0∞"
+  },
+  "\\entails": {
+    "body": "⊢",
+    "description": "⊢"
+  },
+  "\\ep": {
+    "body": "ε",
+    "description": "ε"
+  },
+  "\\eps": {
+    "body": "ε",
+    "description": "ε"
+  },
+  "\\epsilon": {
+    "body": "ε",
+    "description": "ε"
+  },
+  "\\eqcirc": {
+    "body": "≖",
+    "description": "≖"
+  },
+  "\\eqcolon": {
+    "body": "≕",
+    "description": "≕"
+  },
+  "\\eqn": {
+    "body": "≠",
+    "description": "≠"
+  },
+  "\\eqslantgtr": {
+    "body": "⋝",
+    "description": "⋝"
+  },
+  "\\eqslantless": {
+    "body": "⋜",
+    "description": "⋜"
+  },
+  "\\equiv": {
+    "body": "≃",
+    "description": "≃"
+  },
+  "\\et": {
+    "body": "η",
+    "description": "η"
+  },
+  "\\eta": {
+    "body": "η",
+    "description": "η"
+  },
+  "\\euro": {
+    "body": "€",
+    "description": "€"
+  },
+  "\\ex": {
+    "body": "∃",
+    "description": "∃"
+  },
+  "\\exf": {
+    "body": "∃ᶠ",
+    "description": "∃ᶠ"
+  },
+  "\\exists": {
+    "body": "∃",
+    "description": "∃"
+  },
+  "\\exn": {
+    "body": "∄",
+    "description": "∄"
+  },
+  "\\f<": {
+    "body": "‹",
+    "description": "‹"
+  },
+  "\\f<<": {
+    "body": "«",
+    "description": "«"
+  },
+  "\\f<<>>": {
+    "body": "«$0»",
+    "description": "«»"
+  },
+  "\\f<>": {
+    "body": "‹$0›",
+    "description": "‹›"
+  },
+  "\\f>": {
+    "body": "›",
+    "description": "›"
+  },
+  "\\f>>": {
+    "body": "»",
+    "description": "»"
+  },
+  "\\facsimile": {
+    "body": "℻",
+    "description": "℻"
+  },
+  "\\fallingdotseq": {
+    "body": "≒",
+    "description": "≒"
+  },
+  "\\fei": {
+    "body": "ϥ",
+    "description": "ϥ"
+  },
+  "\\female": {
+    "body": "♀",
+    "description": "♀"
+  },
+  "\\finprod": {
+    "body": "∏ᶠ",
+    "description": "∏ᶠ"
+  },
+  "\\finsum": {
+    "body": "∑ᶠ",
+    "description": "∑ᶠ"
+  },
+  "\\finsupp": {
+    "body": "→₀",
+    "description": "→₀"
+  },
+  "\\flat": {
+    "body": "♭",
+    "description": "♭"
+  },
+  "\\floor": {
+    "body": "⌊$0⌋",
+    "description": "⌊⌋"
+  },
+  "\\flq": {
+    "body": "‹",
+    "description": "‹"
+  },
+  "\\flqq": {
+    "body": "«",
+    "description": "«"
+  },
+  "\\forall": {
+    "body": "∀",
+    "description": "∀"
+  },
+  "\\frac": {
+    "body": "¼",
+    "description": "¼"
+  },
+  "\\frac1": {
+    "body": "⅟",
+    "description": "⅟"
+  },
+  "\\frac12": {
+    "body": "½",
+    "description": "½"
+  },
+  "\\frac13": {
+    "body": "⅓",
+    "description": "⅓"
+  },
+  "\\frac14": {
+    "body": "¼",
+    "description": "¼"
+  },
+  "\\frac15": {
+    "body": "⅕",
+    "description": "⅕"
+  },
+  "\\frac16": {
+    "body": "⅙",
+    "description": "⅙"
+  },
+  "\\frac18": {
+    "body": "⅛",
+    "description": "⅛"
+  },
+  "\\frac23": {
+    "body": "⅔",
+    "description": "⅔"
+  },
+  "\\frac25": {
+    "body": "⅖",
+    "description": "⅖"
+  },
+  "\\frac34": {
+    "body": "¾",
+    "description": "¾"
+  },
+  "\\frac35": {
+    "body": "⅗",
+    "description": "⅗"
+  },
+  "\\frac38": {
+    "body": "⅜",
+    "description": "⅜"
+  },
+  "\\frac45": {
+    "body": "⅘",
+    "description": "⅘"
+  },
+  "\\frac56": {
+    "body": "⅚",
+    "description": "⅚"
+  },
+  "\\frac58": {
+    "body": "⅝",
+    "description": "⅝"
+  },
+  "\\frac78": {
+    "body": "⅞",
+    "description": "⅞"
+  },
+  "\\frown": {
+    "body": "⌢",
+    "description": "⌢"
+  },
+  "\\frq": {
+    "body": "›",
+    "description": "›"
+  },
+  "\\frqq": {
+    "body": "»",
+    "description": "»"
+  },
+  "\\fun": {
+    "body": "λ",
+    "description": "λ"
+  },
+  "\\functor": {
+    "body": "⥤",
+    "description": "⥤"
+  },
+  "\\fuzzy": {
+    "body": "‖",
+    "description": "‖"
+  },
+  "\\g": {
+    "body": "γ",
+    "description": "γ"
+  },
+  "\\ga": {
+    "body": "γ",
+    "description": "γ"
+  },
+  "\\gamma": {
+    "body": "γ",
+    "description": "γ"
+  },
+  "\\gangia": {
+    "body": "ϫ",
+    "description": "ϫ"
+  },
+  "\\ge": {
+    "body": "≥",
+    "description": "≥"
+  },
+  "\\gen": {
+    "body": "≱",
+    "description": "≱"
+  },
+  "\\geq": {
+    "body": "≥",
+    "description": "≥"
+  },
+  "\\geqn": {
+    "body": "≱",
+    "description": "≱"
+  },
+  "\\geqq": {
+    "body": "≧",
+    "description": "≧"
+  },
+  "\\geqslant": {
+    "body": "≥",
+    "description": "≥"
+  },
+  "\\gets": {
+    "body": "←",
+    "description": "←"
+  },
+  "\\gg": {
+    "body": "≫",
+    "description": "≫"
+  },
+  "\\ggg": {
+    "body": "⋙",
+    "description": "⋙"
+  },
+  "\\gimel": {
+    "body": "ℷ",
+    "description": "ℷ"
+  },
+  "\\glb": {
+    "body": "⊓",
+    "description": "⊓"
+  },
+  "\\glq": {
+    "body": "‚",
+    "description": "‚"
+  },
+  "\\glqq": {
+    "body": "„",
+    "description": "„"
+  },
+  "\\gnapprox": {
+    "body": "⋧",
+    "description": "⋧"
+  },
+  "\\gneq": {
+    "body": "≩",
+    "description": "≩"
+  },
+  "\\gneqq": {
+    "body": "≩",
+    "description": "≩"
+  },
+  "\\gnsim": {
+    "body": "⋧",
+    "description": "⋧"
+  },
+  "\\goal": {
+    "body": "⊢",
+    "description": "⊢"
+  },
+  "\\grq": {
+    "body": "‘",
+    "description": "‘"
+  },
+  "\\grqq": {
+    "body": "“",
+    "description": "“"
+  },
+  "\\gtrapprox": {
+    "body": "≳",
+    "description": "≳"
+  },
+  "\\gtrdot": {
+    "body": "⋗",
+    "description": "⋗"
+  },
+  "\\gtreqless": {
+    "body": "⋛",
+    "description": "⋛"
+  },
+  "\\gtreqqless": {
+    "body": "⋛",
+    "description": "⋛"
+  },
+  "\\gtrless": {
+    "body": "≷",
+    "description": "≷"
+  },
+  "\\gtrsim": {
+    "body": "≳",
+    "description": "≳"
+  },
+  "\\guarani": {
+    "body": "₲",
+    "description": "₲"
+  },
+  "\\gvertneqq": {
+    "body": "≩",
+    "description": "≩"
+  },
+  "\\h<": {
+    "body": "❰",
+    "description": "❰"
+  },
+  "\\h<>": {
+    "body": "❰$0❱",
+    "description": "❰❱"
+  },
+  "\\h>": {
+    "body": "❱",
+    "description": "❱"
+  },
+  "\\hbar": {
+    "body": "ℏ",
+    "description": "ℏ"
+  },
+  "\\hcomp": {
+    "body": "◫",
+    "description": "◫"
+  },
+  "\\heartsuit": {
+    "body": "♥",
+    "description": "♥"
+  },
+  "\\heq": {
+    "body": "≍",
+    "description": "≍"
+  },
+  "\\heta": {
+    "body": "ͱ",
+    "description": "ͱ"
+  },
+  "\\heyting": {
+    "body": "⇨",
+    "description": "⇨"
+  },
+  "\\himp": {
+    "body": "⇨",
+    "description": "⇨"
+  },
+  "\\hnot": {
+    "body": "￢",
+    "description": "￢"
+  },
+  "\\hom": {
+    "body": "⟶",
+    "description": "⟶"
+  },
+  "\\homotopy": {
+    "body": "∼",
+    "description": "∼"
+  },
+  "\\hookleftarrow": {
+    "body": "↩",
+    "description": "↩"
+  },
+  "\\hookrightarrow": {
+    "body": "↪",
+    "description": "↪"
+  },
+  "\\hori": {
+    "body": "ϩ",
+    "description": "ϩ"
+  },
+  "\\hryvnia": {
+    "body": "₴",
+    "description": "₴"
+  },
+  "\\i": {
+    "body": "∩",
+    "description": "∩"
+  },
+  "\\iff": {
+    "body": "↔",
+    "description": "↔"
+  },
+  "\\imath": {
+    "body": "ı",
+    "description": "ı"
+  },
+  "\\imp": {
+    "body": "→",
+    "description": "→"
+  },
+  "\\in": {
+    "body": "∈",
+    "description": "∈"
+  },
+  "\\increment": {
+    "body": "∆",
+    "description": "∆"
+  },
+  "\\inf": {
+    "body": "⊓",
+    "description": "⊓"
+  },
+  "\\infi": {
+    "body": "⨅",
+    "description": "⨅"
+  },
+  "\\infty": {
+    "body": "∞",
+    "description": "∞"
+  },
+  "\\inn": {
+    "body": "∉",
+    "description": "∉"
+  },
+  "\\int": {
+    "body": "ℤ",
+    "description": "ℤ"
+  },
+  "\\integral": {
+    "body": "∫",
+    "description": "∫"
+  },
+  "\\integral-": {
+    "body": "⨍",
+    "description": "⨍"
+  },
+  "\\inter": {
+    "body": "∩",
+    "description": "∩"
+  },
+  "\\intercal": {
+    "body": "⊺",
+    "description": "⊺"
+  },
+  "\\intersection": {
+    "body": "∩",
+    "description": "∩"
+  },
+  "\\inv": {
+    "body": "⁻¹",
+    "description": "⁻¹"
+  },
+  "\\io": {
+    "body": "ι",
+    "description": "ι"
+  },
+  "\\iota": {
+    "body": "ι",
+    "description": "ι"
+  },
+  "\\iso": {
+    "body": "≅",
+    "description": "≅"
+  },
+  "\\join": {
+    "body": "⊔",
+    "description": "⊔"
+  },
+  "\\kI": {
+    "body": "Į",
+    "description": "Į"
+  },
+  "\\ka": {
+    "body": "κ",
+    "description": "κ"
+  },
+  "\\kappa": {
+    "body": "κ",
+    "description": "κ"
+  },
+  "\\kelvin": {
+    "body": "K",
+    "description": "K"
+  },
+  "\\khei": {
+    "body": "ϧ",
+    "description": "ϧ"
+  },
+  "\\ki": {
+    "body": "į",
+    "description": "į"
+  },
+  "\\kip": {
+    "body": "₭",
+    "description": "₭"
+  },
+  "\\koppa": {
+    "body": "ϟ",
+    "description": "ϟ"
+  },
+  "\\l": {
+    "body": "←",
+    "description": "←"
+  },
+  "\\l-": {
+    "body": "←",
+    "description": "←"
+  },
+  "\\l--": {
+    "body": "⟵",
+    "description": "⟵"
+  },
+  "\\l-2": {
+    "body": "⇇",
+    "description": "⇇"
+  },
+  "\\l->": {
+    "body": "↢",
+    "description": "↢"
+  },
+  "\\l-n": {
+    "body": "↚",
+    "description": "↚"
+  },
+  "\\l-r-": {
+    "body": "⇆",
+    "description": "⇆"
+  },
+  "\\l-|": {
+    "body": "↤",
+    "description": "↤"
+  },
+  "\\l1": {
+    "body": "→₁",
+    "description": "→₁"
+  },
+  "\\l1simplefunc": {
+    "body": "→₁ₛ",
+    "description": "→₁ₛ"
+  },
+  "\\l=": {
+    "body": "⇐",
+    "description": "⇐"
+  },
+  "\\l==": {
+    "body": "⇚",
+    "description": "⇚"
+  },
+  "\\l=n": {
+    "body": "⇍",
+    "description": "⇍"
+  },
+  "\\la": {
+    "body": "λ",
+    "description": "λ"
+  },
+  "\\lam": {
+    "body": "λ",
+    "description": "λ"
+  },
+  "\\lambda": {
+    "body": "λ",
+    "description": "λ"
+  },
+  "\\lamda": {
+    "body": "λ",
+    "description": "λ"
+  },
+  "\\langle": {
+    "body": "⟨",
+    "description": "⟨"
+  },
+  "\\lari": {
+    "body": "₾",
+    "description": "₾"
+  },
+  "\\lbag": {
+    "body": "⟅",
+    "description": "⟅"
+  },
+  "\\lceil": {
+    "body": "⌈",
+    "description": "⌈"
+  },
+  "\\ldata": {
+    "body": "《",
+    "description": "《"
+  },
+  "\\ldots": {
+    "body": "…",
+    "description": "…"
+  },
+  "\\ldq": {
+    "body": "“",
+    "description": "“"
+  },
+  "\\le": {
+    "body": "≤",
+    "description": "≤"
+  },
+  "\\leadsto": {
+    "body": "↝",
+    "description": "↝"
+  },
+  "\\leftarrow": {
+    "body": "←",
+    "description": "←"
+  },
+  "\\leftarrowtail": {
+    "body": "↢",
+    "description": "↢"
+  },
+  "\\leftharpoondown": {
+    "body": "↽",
+    "description": "↽"
+  },
+  "\\leftharpoonup": {
+    "body": "↼",
+    "description": "↼"
+  },
+  "\\leftleftarrows": {
+    "body": "⇇",
+    "description": "⇇"
+  },
+  "\\leftrightarrow": {
+    "body": "↔",
+    "description": "↔"
+  },
+  "\\leftrightarrows": {
+    "body": "⇆",
+    "description": "⇆"
+  },
+  "\\leftrightharpoons": {
+    "body": "⇋",
+    "description": "⇋"
+  },
+  "\\leftrightsquigarrow": {
+    "body": "↭",
+    "description": "↭"
+  },
+  "\\leftthreetimes": {
+    "body": "⋋",
+    "description": "⋋"
+  },
+  "\\len": {
+    "body": "≰",
+    "description": "≰"
+  },
+  "\\leq": {
+    "body": "≤",
+    "description": "≤"
+  },
+  "\\leqn": {
+    "body": "≰",
+    "description": "≰"
+  },
+  "\\leqq": {
+    "body": "≦",
+    "description": "≦"
+  },
+  "\\leqslant": {
+    "body": "≤",
+    "description": "≤"
+  },
+  "\\lessapprox": {
+    "body": "≲",
+    "description": "≲"
+  },
+  "\\lessdot": {
+    "body": "⋖",
+    "description": "⋖"
+  },
+  "\\lesseqgtr": {
+    "body": "⋚",
+    "description": "⋚"
+  },
+  "\\lesseqqgtr": {
+    "body": "⋚",
+    "description": "⋚"
+  },
+  "\\lessgtr": {
+    "body": "≶",
+    "description": "≶"
+  },
+  "\\lesssim": {
+    "body": "≲",
+    "description": "≲"
+  },
+  "\\lf": {
+    "body": "⧏",
+    "description": "⧏"
+  },
+  "\\lfloor": {
+    "body": "⌊",
+    "description": "⌊"
+  },
+  "\\lhd": {
+    "body": "◁",
+    "description": "◁"
+  },
+  "\\liel": {
+    "body": "⁅",
+    "description": "⁅"
+  },
+  "\\lier": {
+    "body": "⁆",
+    "description": "⁆"
+  },
+  "\\linearmap": {
+    "body": "→ₗ",
+    "description": "→ₗ"
+  },
+  "\\lira": {
+    "body": "₤",
+    "description": "₤"
+  },
+  "\\ll": {
+    "body": "≪",
+    "description": "≪"
+  },
+  "\\ll-": {
+    "body": "↞",
+    "description": "↞"
+  },
+  "\\llbracket": {
+    "body": "〚",
+    "description": "〚"
+  },
+  "\\llcorner": {
+    "body": "⌞",
+    "description": "⌞"
+  },
+  "\\lnapprox": {
+    "body": "⋦",
+    "description": "⋦"
+  },
+  "\\lneq": {
+    "body": "≨",
+    "description": "≨"
+  },
+  "\\lneqq": {
+    "body": "≨",
+    "description": "≨"
+  },
+  "\\lnot": {
+    "body": "¬",
+    "description": "¬"
+  },
+  "\\lnsim": {
+    "body": "⋦",
+    "description": "⋦"
+  },
+  "\\longleftarrow": {
+    "body": "⟵",
+    "description": "⟵"
+  },
+  "\\longleftrightarrow": {
+    "body": "⟷",
+    "description": "⟷"
+  },
+  "\\longrightarrow": {
+    "body": "⟶",
+    "description": "⟶"
+  },
+  "\\looparrowleft": {
+    "body": "↫",
+    "description": "↫"
+  },
+  "\\looparrowright": {
+    "body": "↬",
+    "description": "↬"
+  },
+  "\\lozenge": {
+    "body": "✧",
+    "description": "✧"
+  },
+  "\\lq": {
+    "body": "‘",
+    "description": "‘"
+  },
+  "\\lr": {
+    "body": "↔",
+    "description": "↔"
+  },
+  "\\lr-": {
+    "body": "↔",
+    "description": "↔"
+  },
+  "\\lr--": {
+    "body": "⟷",
+    "description": "⟷"
+  },
+  "\\lr-n": {
+    "body": "↮",
+    "description": "↮"
+  },
+  "\\lr=": {
+    "body": "⇔",
+    "description": "⇔"
+  },
+  "\\lr=n": {
+    "body": "⇎",
+    "description": "⇎"
+  },
+  "\\lrcorner": {
+    "body": "⌟",
+    "description": "⌟"
+  },
+  "\\lr~": {
+    "body": "↭",
+    "description": "↭"
+  },
+  "\\lsimplex": {
+    "body": "⦋",
+    "description": "⦋"
+  },
+  "\\ltimes": {
+    "body": "⋉",
+    "description": "⋉"
+  },
+  "\\lub": {
+    "body": "⊔",
+    "description": "⊔"
+  },
+  "\\lvertneqq": {
+    "body": "≨",
+    "description": "≨"
+  },
+  "\\l~": {
+    "body": "↜",
+    "description": "↜"
+  },
+  "\\m": {
+    "body": "μ",
+    "description": "μ"
+  },
+  "\\m=": {
+    "body": "≞",
+    "description": "≞"
+  },
+  "\\ma": {
+    "body": "↦",
+    "description": "↦"
+  },
+  "\\male": {
+    "body": "♂",
+    "description": "♂"
+  },
+  "\\maltese": {
+    "body": "✠",
+    "description": "✠"
+  },
+  "\\manat": {
+    "body": "₼",
+    "description": "₼"
+  },
+  "\\mapsto": {
+    "body": "↦",
+    "description": "↦"
+  },
+  "\\mathscr{I}": {
+    "body": "ℐ",
+    "description": "ℐ"
+  },
+  "\\measuredangle": {
+    "body": "∡",
+    "description": "∡"
+  },
+  "\\meet": {
+    "body": "⊓",
+    "description": "⊓"
+  },
+  "\\mem": {
+    "body": "∈",
+    "description": "∈"
+  },
+  "\\member": {
+    "body": "∈",
+    "description": "∈"
+  },
+  "\\mho": {
+    "body": "℧",
+    "description": "℧"
+  },
+  "\\micro": {
+    "body": "µ",
+    "description": "µ"
+  },
+  "\\mid": {
+    "body": "∣",
+    "description": "∣"
+  },
+  "\\mill": {
+    "body": "₥",
+    "description": "₥"
+  },
+  "\\minus": {
+    "body": "−",
+    "description": "−"
+  },
+  "\\miny": {
+    "body": "⧿",
+    "description": "⧿"
+  },
+  "\\models": {
+    "body": "⊧",
+    "description": "⊧"
+  },
+  "\\mop": {
+    "body": "ᵐᵒᵖ",
+    "description": "ᵐᵒᵖ"
+  },
+  "\\mp": {
+    "body": "∓",
+    "description": "∓"
+  },
+  "\\mu": {
+    "body": "μ",
+    "description": "μ"
+  },
+  "\\mulopposite": {
+    "body": "ᵐᵒᵖ",
+    "description": "ᵐᵒᵖ"
+  },
+  "\\multimap": {
+    "body": "⊸",
+    "description": "⊸"
+  },
+  "\\multiplication": {
+    "body": "×",
+    "description": "×"
+  },
+  "\\nLeftarrow": {
+    "body": "⇍",
+    "description": "⇍"
+  },
+  "\\nLeftrightarrow": {
+    "body": "⇎",
+    "description": "⇎"
+  },
+  "\\nRightarrow": {
+    "body": "⇏",
+    "description": "⇏"
+  },
+  "\\nVDash": {
+    "body": "⊯",
+    "description": "⊯"
+  },
+  "\\nVdash": {
+    "body": "⊮",
+    "description": "⊮"
+  },
+  "\\nabla": {
+    "body": "∇",
+    "description": "∇"
+  },
+  "\\naira": {
+    "body": "₦",
+    "description": "₦"
+  },
+  "\\napprox": {
+    "body": "≉",
+    "description": "≉"
+  },
+  "\\nat": {
+    "body": "ℕ",
+    "description": "ℕ"
+  },
+  "\\nat_trans": {
+    "body": "⟹",
+    "description": "⟹"
+  },
+  "\\nattrans": {
+    "body": "⟹",
+    "description": "⟹"
+  },
+  "\\natural": {
+    "body": "♮",
+    "description": "♮"
+  },
+  "\\nbhds": {
+    "body": "𝓝",
+    "description": "𝓝"
+  },
+  "\\nceil": {
+    "body": "⌈$0⌉₊",
+    "description": "⌈⌉₊"
+  },
+  "\\ncong": {
+    "body": "≇",
+    "description": "≇"
+  },
+  "\\ne": {
+    "body": "≠",
+    "description": "≠"
+  },
+  "\\nearrow": {
+    "body": "↗",
+    "description": "↗"
+  },
+  "\\neg": {
+    "body": "¬",
+    "description": "¬"
+  },
+  "\\neq": {
+    "body": "≠",
+    "description": "≠"
+  },
+  "\\nequiv": {
+    "body": "≢",
+    "description": "≢"
+  },
+  "\\nexists": {
+    "body": "∄",
+    "description": "∄"
+  },
+  "\\nfloor": {
+    "body": "⌊$0⌋₊",
+    "description": "⌊⌋₊"
+  },
+  "\\ngeq": {
+    "body": "≱",
+    "description": "≱"
+  },
+  "\\ngeqq": {
+    "body": "≱",
+    "description": "≱"
+  },
+  "\\ngeqslant": {
+    "body": "≱",
+    "description": "≱"
+  },
+  "\\ngtr": {
+    "body": "≯",
+    "description": "≯"
+  },
+  "\\nhds": {
+    "body": "𝓝",
+    "description": "𝓝"
+  },
+  "\\ni": {
+    "body": "∋",
+    "description": "∋"
+  },
+  "\\nin": {
+    "body": "∉",
+    "description": "∉"
+  },
+  "\\nleftarrow": {
+    "body": "↚",
+    "description": "↚"
+  },
+  "\\nleftrightarrow": {
+    "body": "↮",
+    "description": "↮"
+  },
+  "\\nleq": {
+    "body": "≰",
+    "description": "≰"
+  },
+  "\\nleqq": {
+    "body": "≰",
+    "description": "≰"
+  },
+  "\\nleqslant": {
+    "body": "≰",
+    "description": "≰"
+  },
+  "\\nless": {
+    "body": "≮",
+    "description": "≮"
+  },
+  "\\nmid": {
+    "body": "∤",
+    "description": "∤"
+  },
+  "\\nni": {
+    "body": "∌",
+    "description": "∌"
+  },
+  "\\nnnorm": {
+    "body": "‖$0‖₊",
+    "description": "‖‖₊"
+  },
+  "\\nnreal": {
+    "body": "ℝ≥0",
+    "description": "ℝ≥0"
+  },
+  "\\nomisma": {
+    "body": "𐆎",
+    "description": "𐆎"
+  },
+  "\\norm": {
+    "body": "‖$0‖",
+    "description": "‖‖"
+  },
+  "\\not": {
+    "body": "¬",
+    "description": "¬"
+  },
+  "\\note": {
+    "body": "♩",
+    "description": "♩"
+  },
+  "\\notin": {
+    "body": "∉",
+    "description": "∉"
+  },
+  "\\notlt": {
+    "body": "≮",
+    "description": "≮"
+  },
+  "\\nparallel": {
+    "body": "∦",
+    "description": "∦"
+  },
+  "\\nprec": {
+    "body": "⊀",
+    "description": "⊀"
+  },
+  "\\npreceq": {
+    "body": "⋠",
+    "description": "⋠"
+  },
+  "\\nrightarrow": {
+    "body": "↛",
+    "description": "↛"
+  },
+  "\\nshortmid": {
+    "body": "∤",
+    "description": "∤"
+  },
+  "\\nsim": {
+    "body": "≁",
+    "description": "≁"
+  },
+  "\\nsimeq": {
+    "body": "≄",
+    "description": "≄"
+  },
+  "\\nsubset": {
+    "body": "⊄",
+    "description": "⊄"
+  },
+  "\\nsubseteq": {
+    "body": "⊈",
+    "description": "⊈"
+  },
+  "\\nsubseteqq": {
+    "body": "⊈",
+    "description": "⊈"
+  },
+  "\\nsucc": {
+    "body": "⊁",
+    "description": "⊁"
+  },
+  "\\nsucceq": {
+    "body": "⋡",
+    "description": "⋡"
+  },
+  "\\nsupset": {
+    "body": "⊅",
+    "description": "⊅"
+  },
+  "\\nsupseteq": {
+    "body": "⊉",
+    "description": "⊉"
+  },
+  "\\nsupseteqq": {
+    "body": "⊉",
+    "description": "⊉"
+  },
+  "\\ntriangleleft": {
+    "body": "⋪",
+    "description": "⋪"
+  },
+  "\\ntrianglelefteq": {
+    "body": "⋬",
+    "description": "⋬"
+  },
+  "\\ntriangleright": {
+    "body": "⋫",
+    "description": "⋫"
+  },
+  "\\ntrianglerighteq": {
+    "body": "⋭",
+    "description": "⋭"
+  },
+  "\\nu": {
+    "body": "ν",
+    "description": "ν"
+  },
+  "\\numero": {
+    "body": "№",
+    "description": "№"
+  },
+  "\\nvDash": {
+    "body": "⊭",
+    "description": "⊭"
+  },
+  "\\nvdash": {
+    "body": "⊬",
+    "description": "⊬"
+  },
+  "\\nwarrow": {
+    "body": "↖",
+    "description": "↖"
+  },
+  "\\o": {
+    "body": "∘",
+    "description": "∘"
+  },
+  "\\o*": {
+    "body": "∘*",
+    "description": "∘*"
+  },
+  "\\o+": {
+    "body": "⊕",
+    "description": "⊕"
+  },
+  "\\o-": {
+    "body": "⊝",
+    "description": "⊝"
+  },
+  "\\o--": {
+    "body": "⊖",
+    "description": "⊖"
+  },
+  "\\o.": {
+    "body": "⊙",
+    "description": "⊙"
+  },
+  "\\o/": {
+    "body": "⊘",
+    "description": "⊘"
+  },
+  "\\o=": {
+    "body": "⊜",
+    "description": "⊜"
+  },
+  "\\octagonal": {
+    "body": "🛑",
+    "description": "🛑"
+  },
+  "\\od": {
+    "body": "ᵒᵈ",
+    "description": "ᵒᵈ"
+  },
+  "\\odot": {
+    "body": "⊙",
+    "description": "⊙"
+  },
+  "\\oe": {
+    "body": "œ",
+    "description": "œ"
+  },
+  "\\ohm": {
+    "body": "Ω",
+    "description": "Ω"
+  },
+  "\\oiint": {
+    "body": "∯",
+    "description": "∯"
+  },
+  "\\oint": {
+    "body": "∮",
+    "description": "∮"
+  },
+  "\\om": {
+    "body": "ω",
+    "description": "ω"
+  },
+  "\\omega": {
+    "body": "ω",
+    "description": "ω"
+  },
+  "\\omicron": {
+    "body": "ο",
+    "description": "ο"
+  },
+  "\\ominus": {
+    "body": "⊖",
+    "description": "⊖"
+  },
+  "\\oo": {
+    "body": "⊚",
+    "description": "⊚"
+  },
+  "\\op": {
+    "body": "ᵒᵖ",
+    "description": "ᵒᵖ"
+  },
+  "\\oplus": {
+    "body": "⊕",
+    "description": "⊕"
+  },
+  "\\opposite": {
+    "body": "ᵒᵖ",
+    "description": "ᵒᵖ"
+  },
+  "\\or": {
+    "body": "∨",
+    "description": "∨"
+  },
+  "\\or=": {
+    "body": "≚",
+    "description": "≚"
+  },
+  "\\orderdual": {
+    "body": "ᵒᵈ",
+    "description": "ᵒᵈ"
+  },
+  "\\ordfeminine": {
+    "body": "ª",
+    "description": "ª"
+  },
+  "\\ordmasculine": {
+    "body": "º",
+    "description": "º"
+  },
+  "\\oslash": {
+    "body": "⊘",
+    "description": "⊘"
+  },
+  "\\otimes": {
+    "body": "⊗",
+    "description": "⊗"
+  },
+  "\\ounce": {
+    "body": "℥",
+    "description": "℥"
+  },
+  "\\ox": {
+    "body": "⊗",
+    "description": "⊗"
+  },
+  "\\p": {
+    "body": "Π",
+    "description": "Π"
+  },
+  "\\pa": {
+    "body": "▰",
+    "description": "▰"
+  },
+  "\\pab": {
+    "body": "▰",
+    "description": "▰"
+  },
+  "\\paragraph": {
+    "body": "¶",
+    "description": "¶"
+  },
+  "\\parallel": {
+    "body": "∥",
+    "description": "∥"
+  },
+  "\\partial": {
+    "body": "∂",
+    "description": "∂"
+  },
+  "\\partnership": {
+    "body": "㉐",
+    "description": "㉐"
+  },
+  "\\paw": {
+    "body": "▱",
+    "description": "▱"
+  },
+  "\\pd": {
+    "body": "∂",
+    "description": "∂"
+  },
+  "\\per": {
+    "body": "⅌",
+    "description": "⅌"
+  },
+  "\\permil": {
+    "body": "‰",
+    "description": "‰"
+  },
+  "\\perp": {
+    "body": "⟂",
+    "description": "⟂"
+  },
+  "\\peseta": {
+    "body": "₧",
+    "description": "₧"
+  },
+  "\\peso": {
+    "body": "₱",
+    "description": "₱"
+  },
+  "\\ph": {
+    "body": "φ",
+    "description": "φ"
+  },
+  "\\phi": {
+    "body": "φ",
+    "description": "φ"
+  },
+  "\\pi": {
+    "body": "π",
+    "description": "π"
+  },
+  "\\pilcrow": {
+    "body": "¶",
+    "description": "¶"
+  },
+  "\\pitchfork": {
+    "body": "⋔",
+    "description": "⋔"
+  },
+  "\\pitensorproduct": {
+    "body": "⨂",
+    "description": "⨂"
+  },
+  "\\pm": {
+    "body": "±",
+    "description": "±"
+  },
+  "\\pound": {
+    "body": "£",
+    "description": "£"
+  },
+  "\\pounds": {
+    "body": "£",
+    "description": "£"
+  },
+  "\\powerset": {
+    "body": "𝒫",
+    "description": "𝒫"
+  },
+  "\\pr": {
+    "body": "↣",
+    "description": "↣"
+  },
+  "\\prec": {
+    "body": "≺",
+    "description": "≺"
+  },
+  "\\precapprox": {
+    "body": "≾",
+    "description": "≾"
+  },
+  "\\preceq": {
+    "body": "≼",
+    "description": "≼"
+  },
+  "\\precnapprox": {
+    "body": "⋨",
+    "description": "⋨"
+  },
+  "\\precnsim": {
+    "body": "⋨",
+    "description": "⋨"
+  },
+  "\\precsim": {
+    "body": "≾",
+    "description": "≾"
+  },
+  "\\preim": {
+    "body": "⁻¹'",
+    "description": "⁻¹'"
+  },
+  "\\preimage": {
+    "body": "⁻¹'",
+    "description": "⁻¹'"
+  },
+  "\\prime": {
+    "body": "′",
+    "description": "′"
+  },
+  "\\prod": {
+    "body": "∏",
+    "description": "∏"
+  },
+  "\\prohibited": {
+    "body": "🛇",
+    "description": "🛇"
+  },
+  "\\propto": {
+    "body": "∝",
+    "description": "∝"
+  },
+  "\\ps": {
+    "body": "ψ",
+    "description": "ψ"
+  },
+  "\\psi": {
+    "body": "ψ",
+    "description": "ψ"
+  },
+  "\\qed": {
+    "body": "∎",
+    "description": "∎"
+  },
+  "\\quot": {
+    "body": "⧸",
+    "description": "⧸"
+  },
+  "\\r!": {
+    "body": "¡",
+    "description": "¡"
+  },
+  "\\r-": {
+    "body": "→",
+    "description": "→"
+  },
+  "\\r--": {
+    "body": "⟶",
+    "description": "⟶"
+  },
+  "\\r-2": {
+    "body": "⇉",
+    "description": "⇉"
+  },
+  "\\r-3": {
+    "body": "⇶",
+    "description": "⇶"
+  },
+  "\\r->": {
+    "body": "↣",
+    "description": "↣"
+  },
+  "\\r-l-": {
+    "body": "⇄",
+    "description": "⇄"
+  },
+  "\\r-n": {
+    "body": "↛",
+    "description": "↛"
+  },
+  "\\r-o": {
+    "body": "⊸",
+    "description": "⊸"
+  },
+  "\\r-|": {
+    "body": "↦",
+    "description": "↦"
+  },
+  "\\r0": {
+    "body": "→₀",
+    "description": "→₀"
+  },
+  "\\r1": {
+    "body": "→₁",
+    "description": "→₁"
+  },
+  "\\r1s": {
+    "body": "→₁ₛ",
+    "description": "→₁ₛ"
+  },
+  "\\r=": {
+    "body": "⇒",
+    "description": "⇒"
+  },
+  "\\r==": {
+    "body": "⇛",
+    "description": "⇛"
+  },
+  "\\r=n": {
+    "body": "⇏",
+    "description": "⇏"
+  },
+  "\\r^b": {
+    "body": "→ᵇ",
+    "description": "→ᵇ"
+  },
+  "\\r_0": {
+    "body": "→₀",
+    "description": "→₀"
+  },
+  "\\r_1": {
+    "body": "→₁",
+    "description": "→₁"
+  },
+  "\\r_1s": {
+    "body": "→₁ₛ",
+    "description": "→₁ₛ"
+  },
+  "\\r_a": {
+    "body": "→ₐ",
+    "description": "→ₐ"
+  },
+  "\\r_l": {
+    "body": "→ₗ",
+    "description": "→ₗ"
+  },
+  "\\r_m": {
+    "body": "→ₘ",
+    "description": "→ₘ"
+  },
+  "\\r_p": {
+    "body": "→ₚ",
+    "description": "→ₚ"
+  },
+  "\\r_s": {
+    "body": "→ₛ",
+    "description": "→ₛ"
+  },
+  "\\r_sl": {
+    "body": "→ₛₗ",
+    "description": "→ₛₗ"
+  },
+  "\\ra": {
+    "body": "→ₐ",
+    "description": "→ₐ"
+  },
+  "\\radioactive": {
+    "body": "☢",
+    "description": "☢"
+  },
+  "\\rangle": {
+    "body": "⟩",
+    "description": "⟩"
+  },
+  "\\rat": {
+    "body": "ℚ",
+    "description": "ℚ"
+  },
+  "\\rb": {
+    "body": "→ᵇ",
+    "description": "→ᵇ"
+  },
+  "\\rbag": {
+    "body": "⟆",
+    "description": "⟆"
+  },
+  "\\rceil": {
+    "body": "⌉",
+    "description": "⌉"
+  },
+  "\\rdata": {
+    "body": "》",
+    "description": "》"
+  },
+  "\\rdq": {
+    "body": "”",
+    "description": "”"
+  },
+  "\\re": {
+    "body": "▬",
+    "description": "▬"
+  },
+  "\\real": {
+    "body": "ℝ",
+    "description": "ℝ"
+  },
+  "\\reb": {
+    "body": "▬",
+    "description": "▬"
+  },
+  "\\registered": {
+    "body": "®",
+    "description": "®"
+  },
+  "\\rew": {
+    "body": "▭",
+    "description": "▭"
+  },
+  "\\rfloor": {
+    "body": "⌋",
+    "description": "⌋"
+  },
+  "\\rh": {
+    "body": "ρ",
+    "description": "ρ"
+  },
+  "\\rhd": {
+    "body": "▷",
+    "description": "▷"
+  },
+  "\\rho": {
+    "body": "ρ",
+    "description": "ρ"
+  },
+  "\\rightangle": {
+    "body": "∟",
+    "description": "∟"
+  },
+  "\\rightarrow": {
+    "body": "→",
+    "description": "→"
+  },
+  "\\rightarrowtail": {
+    "body": "↣",
+    "description": "↣"
+  },
+  "\\rightharpoondown": {
+    "body": "⇁",
+    "description": "⇁"
+  },
+  "\\rightharpoonup": {
+    "body": "⇀",
+    "description": "⇀"
+  },
+  "\\rightleftarrows": {
+    "body": "⇄",
+    "description": "⇄"
+  },
+  "\\rightleftharpoons": {
+    "body": "⇌",
+    "description": "⇌"
+  },
+  "\\rightrightarrows": {
+    "body": "⇉",
+    "description": "⇉"
+  },
+  "\\rightthreetimes": {
+    "body": "⋌",
+    "description": "⋌"
+  },
+  "\\risingdotseq": {
+    "body": "≓",
+    "description": "≓"
+  },
+  "\\rl": {
+    "body": "→ₗ",
+    "description": "→ₗ"
+  },
+  "\\rm": {
+    "body": "→ₘ",
+    "description": "→ₘ"
+  },
+  "\\root": {
+    "body": "√",
+    "description": "√"
+  },
+  "\\rp": {
+    "body": "→ₚ",
+    "description": "→ₚ"
+  },
+  "\\rq": {
+    "body": "’",
+    "description": "’"
+  },
+  "\\rr-": {
+    "body": "↠",
+    "description": "↠"
+  },
+  "\\rrbracket": {
+    "body": "〛",
+    "description": "〛"
+  },
+  "\\rs": {
+    "body": "→ₛ",
+    "description": "→ₛ"
+  },
+  "\\rsimplex": {
+    "body": "⦌",
+    "description": "⦌"
+  },
+  "\\rsl": {
+    "body": "→ₛₗ",
+    "description": "→ₛₗ"
+  },
+  "\\rtimes": {
+    "body": "⋊",
+    "description": "⋊"
+  },
+  "\\ruble": {
+    "body": "₽",
+    "description": "₽"
+  },
+  "\\rupee": {
+    "body": "₨",
+    "description": "₨"
+  },
+  "\\rw": {
+    "body": "▸",
+    "description": "▸"
+  },
+  "\\r~": {
+    "body": "↝",
+    "description": "↝"
+  },
+  "\\sInter": {
+    "body": "⋂₀",
+    "description": "⋂₀"
+  },
+  "\\sUnion": {
+    "body": "⋃₀",
+    "description": "⋃₀"
+  },
+  "\\s[]": {
+    "body": "⦋$0⦌",
+    "description": "⦋⦌"
+  },
+  "\\sampi": {
+    "body": "ϡ",
+    "description": "ϡ"
+  },
+  "\\san": {
+    "body": "ϻ",
+    "description": "ϻ"
+  },
+  "\\sb0": {
+    "body": "𝟬",
+    "description": "𝟬"
+  },
+  "\\sb1": {
+    "body": "𝟭",
+    "description": "𝟭"
+  },
+  "\\sb2": {
+    "body": "𝟮",
+    "description": "𝟮"
+  },
+  "\\sb3": {
+    "body": "𝟯",
+    "description": "𝟯"
+  },
+  "\\sb4": {
+    "body": "𝟰",
+    "description": "𝟰"
+  },
+  "\\sb5": {
+    "body": "𝟱",
+    "description": "𝟱"
+  },
+  "\\sb6": {
+    "body": "𝟲",
+    "description": "𝟲"
+  },
+  "\\sb7": {
+    "body": "𝟳",
+    "description": "𝟳"
+  },
+  "\\sb8": {
+    "body": "𝟴",
+    "description": "𝟴"
+  },
+  "\\sb9": {
+    "body": "𝟵",
+    "description": "𝟵"
+  },
+  "\\sbs": {
+    "body": "﹨",
+    "description": "﹨"
+  },
+  "\\scissor": {
+    "body": "✂",
+    "description": "✂"
+  },
+  "\\searrow": {
+    "body": "↘",
+    "description": "↘"
+  },
+  "\\section": {
+    "body": "§",
+    "description": "§"
+  },
+  "\\semilinearmap": {
+    "body": "→ₛₗ",
+    "description": "→ₛₗ"
+  },
+  "\\setminus": {
+    "body": "\\\\",
+    "description": "\\"
+  },
+  "\\sharp": {
+    "body": "♯",
+    "description": "♯"
+  },
+  "\\shei": {
+    "body": "ϣ",
+    "description": "ϣ"
+  },
+  "\\shima": {
+    "body": "ϭ",
+    "description": "ϭ"
+  },
+  "\\sho": {
+    "body": "ϸ",
+    "description": "ϸ"
+  },
+  "\\shortmid": {
+    "body": "∣",
+    "description": "∣"
+  },
+  "\\si": {
+    "body": "σ",
+    "description": "σ"
+  },
+  "\\sigma": {
+    "body": "σ",
+    "description": "σ"
+  },
+  "\\sigmaobj": {
+    "body": "∐",
+    "description": "∐"
+  },
+  "\\sim": {
+    "body": "∼",
+    "description": "∼"
+  },
+  "\\simeq": {
+    "body": "≃",
+    "description": "≃"
+  },
+  "\\simplefunc": {
+    "body": "→ₛ",
+    "description": "→ₛ"
+  },
+  "\\simplex": {
+    "body": "⦋$0⦌",
+    "description": "⦋⦌"
+  },
+  "\\smallamalg": {
+    "body": "∐",
+    "description": "∐"
+  },
+  "\\smallsetminus": {
+    "body": "∖",
+    "description": "∖"
+  },
+  "\\smallsmile": {
+    "body": "⌣",
+    "description": "⌣"
+  },
+  "\\smile": {
+    "body": "⌣",
+    "description": "⌣"
+  },
+  "\\smul": {
+    "body": "•",
+    "description": "•"
+  },
+  "\\spadesuit": {
+    "body": "♠",
+    "description": "♠"
+  },
+  "\\span": {
+    "body": "∙",
+    "description": "∙"
+  },
+  "\\specializes": {
+    "body": "⤳",
+    "description": "⤳"
+  },
+  "\\spesmilo": {
+    "body": "₷",
+    "description": "₷"
+  },
+  "\\sphericalangle": {
+    "body": "∢",
+    "description": "∢"
+  },
+  "\\sq": {
+    "body": "◾",
+    "description": "◾"
+  },
+  "\\sq.": {
+    "body": "▣",
+    "description": "▣"
+  },
+  "\\sqb": {
+    "body": "■",
+    "description": "■"
+  },
+  "\\sqcap": {
+    "body": "⊓",
+    "description": "⊓"
+  },
+  "\\sqcup": {
+    "body": "⊔",
+    "description": "⊔"
+  },
+  "\\sqo": {
+    "body": "▢",
+    "description": "▢"
+  },
+  "\\sqrt": {
+    "body": "√",
+    "description": "√"
+  },
+  "\\sqsubset": {
+    "body": "⊏",
+    "description": "⊏"
+  },
+  "\\sqsubseteq": {
+    "body": "⊑",
+    "description": "⊑"
+  },
+  "\\sqsupset": {
+    "body": "⊐",
+    "description": "⊐"
+  },
+  "\\sqsupseteq": {
+    "body": "⊒",
+    "description": "⊒"
+  },
+  "\\square": {
+    "body": "□",
+    "description": "□"
+  },
+  "\\squb": {
+    "body": "⊑",
+    "description": "⊑"
+  },
+  "\\squbn": {
+    "body": "⋢",
+    "description": "⋢"
+  },
+  "\\squigarrowright": {
+    "body": "⇝",
+    "description": "⇝"
+  },
+  "\\squp": {
+    "body": "⊒",
+    "description": "⊒"
+  },
+  "\\squpn": {
+    "body": "⋣",
+    "description": "⋣"
+  },
+  "\\sqw": {
+    "body": "□",
+    "description": "□"
+  },
+  "\\ss": {
+    "body": "⊆",
+    "description": "⊆"
+  },
+  "\\ssqub": {
+    "body": "⊏",
+    "description": "⊏"
+  },
+  "\\ssqup": {
+    "body": "⊐",
+    "description": "⊐"
+  },
+  "\\ssub": {
+    "body": "⊂",
+    "description": "⊂"
+  },
+  "\\ssubn": {
+    "body": "⊄",
+    "description": "⊄"
+  },
+  "\\ssubset": {
+    "body": "⊂",
+    "description": "⊂"
+  },
+  "\\ssup": {
+    "body": "⊃",
+    "description": "⊃"
+  },
+  "\\ssupn": {
+    "body": "⊅",
+    "description": "⊅"
+  },
+  "\\ssupset": {
+    "body": "⊃",
+    "description": "⊃"
+  },
+  "\\st": {
+    "body": "⋆",
+    "description": "⋆"
+  },
+  "\\st12": {
+    "body": "✹",
+    "description": "✹"
+  },
+  "\\st4": {
+    "body": "✦",
+    "description": "✦"
+  },
+  "\\st6": {
+    "body": "✶",
+    "description": "✶"
+  },
+  "\\st8": {
+    "body": "✴",
+    "description": "✴"
+  },
+  "\\star": {
+    "body": "⋆",
+    "description": "⋆"
+  },
+  "\\stigma": {
+    "body": "ϛ",
+    "description": "ϛ"
+  },
+  "\\straightphi": {
+    "body": "φ",
+    "description": "φ"
+  },
+  "\\sub": {
+    "body": "⊆",
+    "description": "⊆"
+  },
+  "\\subn": {
+    "body": "⊈",
+    "description": "⊈"
+  },
+  "\\subset": {
+    "body": "⊆",
+    "description": "⊆"
+  },
+  "\\subseteq": {
+    "body": "⊆",
+    "description": "⊆"
+  },
+  "\\subseteqq": {
+    "body": "⊆",
+    "description": "⊆"
+  },
+  "\\subsetneq": {
+    "body": "⊊",
+    "description": "⊊"
+  },
+  "\\subsetneqq": {
+    "body": "⊊",
+    "description": "⊊"
+  },
+  "\\succ": {
+    "body": "≻",
+    "description": "≻"
+  },
+  "\\succapprox": {
+    "body": "≿",
+    "description": "≿"
+  },
+  "\\succcurlyeq": {
+    "body": "≽",
+    "description": "≽"
+  },
+  "\\succeq": {
+    "body": "≽",
+    "description": "≽"
+  },
+  "\\succnapprox": {
+    "body": "⋩",
+    "description": "⋩"
+  },
+  "\\succnsim": {
+    "body": "⋩",
+    "description": "⋩"
+  },
+  "\\succsim": {
+    "body": "≿",
+    "description": "≿"
+  },
+  "\\sum": {
+    "body": "∑",
+    "description": "∑"
+  },
+  "\\sup": {
+    "body": "⊔",
+    "description": "⊔"
+  },
+  "\\supn": {
+    "body": "⊉",
+    "description": "⊉"
+  },
+  "\\supr": {
+    "body": "⨆",
+    "description": "⨆"
+  },
+  "\\supset": {
+    "body": "⊇",
+    "description": "⊇"
+  },
+  "\\supseteq": {
+    "body": "⊇",
+    "description": "⊇"
+  },
+  "\\supseteqq": {
+    "body": "⊇",
+    "description": "⊇"
+  },
+  "\\supsetneq": {
+    "body": "⊋",
+    "description": "⊋"
+  },
+  "\\supsetneqq": {
+    "body": "⊋",
+    "description": "⊋"
+  },
+  "\\surd": {
+    "body": "√",
+    "description": "√"
+  },
+  "\\surd3": {
+    "body": "∛",
+    "description": "∛"
+  },
+  "\\surd4": {
+    "body": "∜",
+    "description": "∜"
+  },
+  "\\swarrow": {
+    "body": "↙",
+    "description": "↙"
+  },
+  "\\sy": {
+    "body": "⁻¹",
+    "description": "⁻¹"
+  },
+  "\\symmdiff": {
+    "body": "∆",
+    "description": "∆"
+  },
+  "\\t=": {
+    "body": "≜",
+    "description": "≜"
+  },
+  "\\ta": {
+    "body": "τ",
+    "description": "τ"
+  },
+  "\\tau": {
+    "body": "τ",
+    "description": "τ"
+  },
+  "\\tb": {
+    "body": "◂",
+    "description": "◂"
+  },
+  "\\telephone": {
+    "body": "℡",
+    "description": "℡"
+  },
+  "\\tenge": {
+    "body": "₸",
+    "description": "₸"
+  },
+  "\\tensorpower": {
+    "body": "⨂",
+    "description": "⨂"
+  },
+  "\\tensorproduct": {
+    "body": "⊗",
+    "description": "⊗"
+  },
+  "\\textbaht": {
+    "body": "฿",
+    "description": "฿"
+  },
+  "\\textcircledP": {
+    "body": "℗",
+    "description": "℗"
+  },
+  "\\textcolonmonetary": {
+    "body": "₡",
+    "description": "₡"
+  },
+  "\\textdied": {
+    "body": "✝",
+    "description": "✝"
+  },
+  "\\textdiscount": {
+    "body": "⁒",
+    "description": "⁒"
+  },
+  "\\textestimated": {
+    "body": "℮",
+    "description": "℮"
+  },
+  "\\textfractionsolidus": {
+    "body": "⁄",
+    "description": "⁄"
+  },
+  "\\textinterrobang": {
+    "body": "‽",
+    "description": "‽"
+  },
+  "\\textlira": {
+    "body": "₤",
+    "description": "₤"
+  },
+  "\\textlquill": {
+    "body": "⁅",
+    "description": "⁅"
+  },
+  "\\textmu": {
+    "body": "µ",
+    "description": "µ"
+  },
+  "\\textmusicalnote": {
+    "body": "♪",
+    "description": "♪"
+  },
+  "\\textnaira": {
+    "body": "₦",
+    "description": "₦"
+  },
+  "\\textnumero": {
+    "body": "№",
+    "description": "№"
+  },
+  "\\textopenbullet": {
+    "body": "◦",
+    "description": "◦"
+  },
+  "\\textpertenthousand": {
+    "body": "‱",
+    "description": "‱"
+  },
+  "\\textpeso": {
+    "body": "₱",
+    "description": "₱"
+  },
+  "\\textrecipe": {
+    "body": "℞",
+    "description": "℞"
+  },
+  "\\textreferencemark": {
+    "body": "※",
+    "description": "※"
+  },
+  "\\textrquill": {
+    "body": "⁆",
+    "description": "⁆"
+  },
+  "\\textwon": {
+    "body": "₩",
+    "description": "₩"
+  },
+  "\\th": {
+    "body": "θ",
+    "description": "θ"
+  },
+  "\\therefore": {
+    "body": "∴",
+    "description": "∴"
+  },
+  "\\theta": {
+    "body": "θ",
+    "description": "θ"
+  },
+  "\\thickapprox": {
+    "body": "≈",
+    "description": "≈"
+  },
+  "\\thicksim": {
+    "body": "∼",
+    "description": "∼"
+  },
+  "\\tie": {
+    "body": "⁀",
+    "description": "⁀"
+  },
+  "\\times": {
+    "body": "×",
+    "description": "×"
+  },
+  "\\tint": {
+    "body": "∯",
+    "description": "∯"
+  },
+  "\\tiny": {
+    "body": "⧾",
+    "description": "⧾"
+  },
+  "\\to": {
+    "body": "→",
+    "description": "→"
+  },
+  "\\to0": {
+    "body": "→₀",
+    "description": "→₀"
+  },
+  "\\to1": {
+    "body": "→₁",
+    "description": "→₁"
+  },
+  "\\to1s": {
+    "body": "→₁ₛ",
+    "description": "→₁ₛ"
+  },
+  "\\to^b": {
+    "body": "→ᵇ",
+    "description": "→ᵇ"
+  },
+  "\\to_0": {
+    "body": "→₀",
+    "description": "→₀"
+  },
+  "\\to_1": {
+    "body": "→₁",
+    "description": "→₁"
+  },
+  "\\to_1s": {
+    "body": "→₁ₛ",
+    "description": "→₁ₛ"
+  },
+  "\\to_a": {
+    "body": "→ₐ",
+    "description": "→ₐ"
+  },
+  "\\to_l": {
+    "body": "→ₗ",
+    "description": "→ₗ"
+  },
+  "\\to_m": {
+    "body": "→ₘ",
+    "description": "→ₘ"
+  },
+  "\\to_p": {
+    "body": "→ₚ",
+    "description": "→ₚ"
+  },
+  "\\to_s": {
+    "body": "→ₛ",
+    "description": "→ₛ"
+  },
+  "\\to_sl": {
+    "body": "→ₛₗ",
+    "description": "→ₛₗ"
+  },
+  "\\toa": {
+    "body": "→ₐ",
+    "description": "→ₐ"
+  },
+  "\\tob": {
+    "body": "→ᵇ",
+    "description": "→ᵇ"
+  },
+  "\\tol": {
+    "body": "→ₗ",
+    "description": "→ₗ"
+  },
+  "\\tom": {
+    "body": "→ₘ",
+    "description": "→ₘ"
+  },
+  "\\top": {
+    "body": "⊤",
+    "description": "⊤"
+  },
+  "\\tos": {
+    "body": "→ₛ",
+    "description": "→ₛ"
+  },
+  "\\tosl": {
+    "body": "→ₛₗ",
+    "description": "→ₛₗ"
+  },
+  "\\tr": {
+    "body": "⬝",
+    "description": "⬝"
+  },
+  "\\trans": {
+    "body": "▹",
+    "description": "▹"
+  },
+  "\\transport": {
+    "body": "▹",
+    "description": "▹"
+  },
+  "\\triangle": {
+    "body": "▵",
+    "description": "▵"
+  },
+  "\\triangledown": {
+    "body": "▿",
+    "description": "▿"
+  },
+  "\\triangleleft": {
+    "body": "◃",
+    "description": "◃"
+  },
+  "\\trianglelefteq": {
+    "body": "⊴",
+    "description": "⊴"
+  },
+  "\\triangleq": {
+    "body": "≜",
+    "description": "≜"
+  },
+  "\\triangleright": {
+    "body": "▹",
+    "description": "▹"
+  },
+  "\\trianglerighteq": {
+    "body": "⊵",
+    "description": "⊵"
+  },
+  "\\tugrik": {
+    "body": "₮",
+    "description": "₮"
+  },
+  "\\tw": {
+    "body": "◃",
+    "description": "◃"
+  },
+  "\\twoheadleftarrow": {
+    "body": "↞",
+    "description": "↞"
+  },
+  "\\twoheadrightarrow": {
+    "body": "↠",
+    "description": "↠"
+  },
+  "\\typecolon": {
+    "body": "⦂",
+    "description": "⦂"
+  },
+  "\\u": {
+    "body": "↑",
+    "description": "↑"
+  },
+  "\\u+": {
+    "body": "⊎",
+    "description": "⊎"
+  },
+  "\\u-": {
+    "body": "↑",
+    "description": "↑"
+  },
+  "\\u-2": {
+    "body": "⇈",
+    "description": "⇈"
+  },
+  "\\u-d-": {
+    "body": "⇅",
+    "description": "⇅"
+  },
+  "\\u-|": {
+    "body": "↥",
+    "description": "↥"
+  },
+  "\\u.": {
+    "body": "⊍",
+    "description": "⊍"
+  },
+  "\\u=": {
+    "body": "⇑",
+    "description": "⇑"
+  },
+  "\\u==": {
+    "body": "⟰",
+    "description": "⟰"
+  },
+  "\\ud": {
+    "body": "↕",
+    "description": "↕"
+  },
+  "\\ud-": {
+    "body": "↕",
+    "description": "↕"
+  },
+  "\\ud-|": {
+    "body": "↨",
+    "description": "↨"
+  },
+  "\\ud=": {
+    "body": "⇕",
+    "description": "⇕"
+  },
+  "\\ul": {
+    "body": "↖",
+    "description": "↖"
+  },
+  "\\ul-": {
+    "body": "↖",
+    "description": "↖"
+  },
+  "\\ul=": {
+    "body": "⇖",
+    "description": "⇖"
+  },
+  "\\ulcorner": {
+    "body": "⌜",
+    "description": "⌜"
+  },
+  "\\un": {
+    "body": "∪",
+    "description": "∪"
+  },
+  "\\uncertainty": {
+    "body": "⯑",
+    "description": "⯑"
+  },
+  "\\undertie": {
+    "body": "‿",
+    "description": "‿"
+  },
+  "\\union": {
+    "body": "∪",
+    "description": "∪"
+  },
+  "\\uparrow": {
+    "body": "↑",
+    "description": "↑"
+  },
+  "\\updownarrow": {
+    "body": "↕",
+    "description": "↕"
+  },
+  "\\upleftharpoon": {
+    "body": "↿",
+    "description": "↿"
+  },
+  "\\uplus": {
+    "body": "⊎",
+    "description": "⊎"
+  },
+  "\\uprightharpoon": {
+    "body": "↾",
+    "description": "↾"
+  },
+  "\\upsilon": {
+    "body": "υ",
+    "description": "υ"
+  },
+  "\\upuparrows": {
+    "body": "⇈",
+    "description": "⇈"
+  },
+  "\\ur": {
+    "body": "↗",
+    "description": "↗"
+  },
+  "\\ur-": {
+    "body": "↗",
+    "description": "↗"
+  },
+  "\\ur=": {
+    "body": "⇗",
+    "description": "⇗"
+  },
+  "\\urcorner": {
+    "body": "⌝",
+    "description": "⌝"
+  },
+  "\\uu-": {
+    "body": "↟",
+    "description": "↟"
+  },
+  "\\v": {
+    "body": "∨",
+    "description": "∨"
+  },
+  "\\vC": {
+    "body": "Č",
+    "description": "Č"
+  },
+  "\\vD": {
+    "body": "Ď",
+    "description": "Ď"
+  },
+  "\\vDash": {
+    "body": "⊨",
+    "description": "⊨"
+  },
+  "\\vE": {
+    "body": "Ě",
+    "description": "Ě"
+  },
+  "\\varbeta": {
+    "body": "ϐ",
+    "description": "ϐ"
+  },
+  "\\varkai": {
+    "body": "ϗ",
+    "description": "ϗ"
+  },
+  "\\varkappa": {
+    "body": "ϰ",
+    "description": "ϰ"
+  },
+  "\\varnothing": {
+    "body": "∅",
+    "description": "∅"
+  },
+  "\\varphi": {
+    "body": "ϕ",
+    "description": "ϕ"
+  },
+  "\\varpi": {
+    "body": "ϖ",
+    "description": "ϖ"
+  },
+  "\\varprime": {
+    "body": "′",
+    "description": "′"
+  },
+  "\\varpropto": {
+    "body": "∝",
+    "description": "∝"
+  },
+  "\\varrho": {
+    "body": "ϱ",
+    "description": "ϱ"
+  },
+  "\\varsigma": {
+    "body": "ς",
+    "description": "ς"
+  },
+  "\\vartheta": {
+    "body": "ϑ",
+    "description": "ϑ"
+  },
+  "\\vartriangleleft": {
+    "body": "⊲",
+    "description": "⊲"
+  },
+  "\\vartriangleright": {
+    "body": "⊳",
+    "description": "⊳"
+  },
+  "\\vc": {
+    "body": "č",
+    "description": "č"
+  },
+  "\\vd": {
+    "body": "ď",
+    "description": "ď"
+  },
+  "\\vdash": {
+    "body": "⊢",
+    "description": "⊢"
+  },
+  "\\vdots": {
+    "body": "⋮",
+    "description": "⋮"
+  },
+  "\\ve": {
+    "body": "ě",
+    "description": "ě"
+  },
+  "\\vectorproduct": {
+    "body": "⨯",
+    "description": "⨯"
+  },
+  "\\vee": {
+    "body": "∨",
+    "description": "∨"
+  },
+  "\\veebar": {
+    "body": "⊻",
+    "description": "⊻"
+  },
+  "\\vsi": {
+    "body": "ς",
+    "description": "ς"
+  },
+  "\\warning": {
+    "body": "⚠",
+    "description": "⚠"
+  },
+  "\\wcovby": {
+    "body": "⩿",
+    "description": "⩿"
+  },
+  "\\wcovers": {
+    "body": "⩿",
+    "description": "⩿"
+  },
+  "\\wedge": {
+    "body": "∧",
+    "description": "∧"
+  },
+  "\\won": {
+    "body": "₩",
+    "description": "₩"
+  },
+  "\\wp": {
+    "body": "℘",
+    "description": "℘"
+  },
+  "\\wr": {
+    "body": "≀",
+    "description": "≀"
+  },
+  "\\x": {
+    "body": "×",
+    "description": "×"
+  },
+  "\\xf": {
+    "body": "×ᶠ",
+    "description": "×ᶠ"
+  },
+  "\\xi": {
+    "body": "ξ",
+    "description": "ξ"
+  },
+  "\\xs": {
+    "body": "×ˢ",
+    "description": "×ˢ"
+  },
+  "\\yen": {
+    "body": "¥",
+    "description": "¥"
+  },
+  "\\ze": {
+    "body": "ζ",
+    "description": "ζ"
+  },
+  "\\zeta": {
+    "body": "ζ",
+    "description": "ζ"
+  },
+  "\\zsqrtd": {
+    "body": "ℤ√",
+    "description": "ℤ√"
+  },
+  "\\{{": {
+    "body": "⦃",
+    "description": "⦃"
+  },
+  "\\{{}}": {
+    "body": "⦃$0⦄",
+    "description": "⦃⦄"
+  },
+  "\\{}": {
+    "body": "{$0}",
+    "description": "{}"
+  },
+  "\\{}_": {
+    "body": "{$0}_",
+    "description": "{}_"
+  },
+  "\\|": {
+    "body": "∣",
+    "description": "∣"
+  },
+  "\\|-": {
+    "body": "⊢",
+    "description": "⊢"
+  },
+  "\\|->": {
+    "body": "↦",
+    "description": "↦"
+  },
+  "\\|-n": {
+    "body": "⊬",
+    "description": "⊬"
+  },
+  "\\|=": {
+    "body": "⊨",
+    "description": "⊨"
+  },
+  "\\|=>": {
+    "body": "⇰",
+    "description": "⇰"
+  },
+  "\\|=n": {
+    "body": "⊭",
+    "description": "⊭"
+  },
+  "\\|n": {
+    "body": "∤",
+    "description": "∤"
+  },
+  "\\||": {
+    "body": "‖",
+    "description": "‖"
+  },
+  "\\||-": {
+    "body": "⊩",
+    "description": "⊩"
+  },
+  "\\||-n": {
+    "body": "⊮",
+    "description": "⊮"
+  },
+  "\\||=": {
+    "body": "⊫",
+    "description": "⊫"
+  },
+  "\\||=n": {
+    "body": "⊯",
+    "description": "⊯"
+  },
+  "\\|||-": {
+    "body": "⊪",
+    "description": "⊪"
+  },
+  "\\||||": {
+    "body": "‖$0‖",
+    "description": "‖‖"
+  },
+  "\\}}": {
+    "body": "⦄",
+    "description": "⦄"
+  },
+  "\\~": {
+    "body": "∼",
+    "description": "∼"
+  },
+  "\\~-": {
+    "body": "≃",
+    "description": "≃"
+  },
+  "\\~-n": {
+    "body": "≄",
+    "description": "≄"
+  },
+  "\\~=": {
+    "body": "≅",
+    "description": "≅"
+  },
+  "\\~=n": {
+    "body": "≇",
+    "description": "≇"
+  },
+  "\\~>": {
+    "body": "⤳",
+    "description": "⤳"
+  },
+  "\\~A": {
+    "body": "Ã",
+    "description": "Ã"
+  },
+  "\\~N": {
+    "body": "Ñ",
+    "description": "Ñ"
+  },
+  "\\~O": {
+    "body": "Õ",
+    "description": "Õ"
+  },
+  "\\~a": {
+    "body": "ã",
+    "description": "ã"
+  },
+  "\\~n": {
+    "body": "≁",
+    "description": "≁"
+  },
+  "\\~o": {
+    "body": "õ",
+    "description": "õ"
+  },
+  "\\~{n}": {
+    "body": "ñ",
+    "description": "ñ"
+  },
+  "\\~~": {
+    "body": "≈",
+    "description": "≈"
+  },
+  "\\~~-": {
+    "body": "≊",
+    "description": "≊"
+  },
+  "\\~~n": {
+    "body": "≉",
+    "description": "≉"
+  },
+  "\\~~~": {
+    "body": "≋",
+    "description": "≋"
+  }
+}

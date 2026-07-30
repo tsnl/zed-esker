@@ -1,10 +1,11 @@
 id = "unit-language"
 name = "Unit Language"
-version = "0.0.2"
+version = "0.1.0"
 schema_version = 1
 authors = ["Nikhil Idiculla"]
 description = "Language support for Unit (.unit files)"
 languages = ["languages/unit"]
+snippets = ["./snippets/unit.json"]
 
 [grammars.unit]
 repository = "https://github.com/tsnl/tree-sitter-unit"
