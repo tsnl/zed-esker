@@ -9,4 +9,4 @@ snippets = ["./snippets/unit.json"]
 
 [grammars.unit]
 repository = "https://github.com/tsnl/tree-sitter-unit"
-rev = "6ef6ce1a550d3ef3fd30f50ca56ec3d32741fab9"
+rev = "28b6e754fb2c0ff570be163a4663beefdaf57615"
