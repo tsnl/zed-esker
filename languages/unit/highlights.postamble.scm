@@ -1,21 +1,25 @@
 ; ------------------------------------------------------------------
 ; Identifiers (hand-tuned — not inferred from the grammar)
 ;   - dunder names      → @function.builtin
-;   - known primitives  → @type.builtin  (non-keyword builtins)
+;   - named intrinsics  → @function.builtin
 ;   - capitalized names → @type
 ;   - everything else   → @variable
 ;
-; Intrinsic type spellings (`i32`, `f64`, …) and `true`/`false` are
-; reserved keywords in the grammar (CstIntrinsicType / CstLitBool), so
-; they never appear as CstIdentifier_name.
+; Atom type spellings (`int64`, `bool`, `unit`, `type`, …) and
+; `true`/`false` are reserved leaves in the grammar (CstAtomType /
+; CstLitBool), so they never appear as CstIdentifier_name.
+;
+; The named intrinsics are ordinary shadowable identifiers that ir_gen
+; resolves to an Intrinsic — keep in sync with `builtin_intrinsic`.
 ; ------------------------------------------------------------------
 
 ((CstIdentifier_name) @function.builtin
   (#match? @function.builtin "^__.*__$"))
 
-((CstIdentifier_name) @type.builtin
-  (#any-of? @type.builtin
-    "unit" "isize" "struct" "enum" "Fn" "Ten"))
+((CstIdentifier_name) @function.builtin
+  (#any-of? @function.builtin
+    "array" "bitwise_and" "bitwise_or" "bitwise_xor"
+    "enum" "import" "match" "newtype" "panic"))
 
 ((CstIdentifier_name) @type
   (#match? @type "^[A-Z]"))
