@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""Regenerate snippets/unit.json from the pinned vscode-lean4 abbreviation table."""
+"""Regenerate snippets/esker.json from the pinned vscode-lean4 abbreviation table."""
 
 import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 TABLE = ROOT / "vendor/vscode-lean4/lean4-unicode-input/src/abbreviations.json"
-SNIPPETS = ROOT / "snippets/unit.json"
+SNIPPETS = ROOT / "snippets/esker.json"
 
-# unit's cst.rs spells a string literal "([^"\\]|\\[bfnrt'\\"])*", so these
+# esker's cst.rs spells a string literal "([^"\\]|\\[bfnrt'\\"])*", so these
 # triggers would fire while you are typing an escape.
 STRING_ESCAPES = set("bfnrt'\\\"")
 

@@ -1,0 +1,4 @@
+name = "Esker"
+grammar = "esker"
+path_suffixes = ["esk"]
+line_comments = ["#"]
