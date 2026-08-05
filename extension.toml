@@ -9,4 +9,4 @@ snippets = ["./snippets/esker.json"]
 
 [grammars.esker]
 repository = "https://github.com/tsnl/tree-sitter-esker"
-rev = "12009cbaa2b4b0a5039a4ed0d2019eaad8d0d982"
+rev = "8cd655b1ea64923fe403962489c4b5a49565ad3f"
