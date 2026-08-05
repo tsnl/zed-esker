@@ -35,6 +35,7 @@
 ; ------------------------------------------------------------------
 
 (CstBindDecl__semi)        @punctuation.delimiter
+(CstField__colon)          @punctuation.delimiter
 (CstOpenDecl__semi)        @punctuation.delimiter
 (CstTypeAnnotation__colon) @punctuation.delimiter
 (CstTypedName__colon)      @punctuation.delimiter
