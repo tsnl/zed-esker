@@ -19,7 +19,7 @@
 ((CstIdentifier_name) @function.builtin
   (#any-of? @function.builtin
     "array" "bitwise_and" "bitwise_or" "bitwise_xor"
-    "enum" "import" "match" "newtype" "panic"))
+    "enum" "import" "match" "newtype" "panic" "union"))
 
 ((CstIdentifier_name) @type
   (#match? @type "^[A-Z]"))
