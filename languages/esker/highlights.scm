@@ -5,11 +5,11 @@
 ; Keywords
 ; ------------------------------------------------------------------
 
-(CstFunctionFormer_Lambda) @keyword.function
-(CstFunctionFormer_Pi)     @keyword.type
-(CstIfExpr__else)          @keyword.conditional
-(CstIfExpr__if)            @keyword.conditional
-(CstOpenDecl__open)        @keyword
+(CstIfExpr__else)       @keyword.conditional
+(CstIfExpr__if)         @keyword.conditional
+(CstLambdaExpr__lambda) @keyword.function
+(CstOpenDecl__open)     @keyword
+(CstPiExpr__pi)         @keyword.type
 
 ; ------------------------------------------------------------------
 ; Operators
@@ -17,8 +17,12 @@
 
 (CstAddOp)             @operator
 (CstApplyExpr__dollar) @operator
+(CstBitAndOp)          @operator
+(CstBitOrOp)           @operator
+(CstBitXorOp)          @operator
 (CstCmpOp)             @operator
 (CstDotExpr__dot)      @operator
+(CstMatchArm__arrow)   @operator
 (CstMulOp)             @operator
 (CstShiftOp)           @operator
 (CstUnaryOp)           @operator
@@ -27,7 +31,6 @@
 ; Literals
 ; ------------------------------------------------------------------
 
-(CstLitBool)   @boolean
 (CstLitNumber) @number
 (CstLitString) @string
 (CstAtomType)  @type.builtin
@@ -37,10 +40,11 @@
 ; Punctuation — delimiters
 ; ------------------------------------------------------------------
 
-(CstBindDecl__semi)        @punctuation.delimiter
-(CstOpenDecl__semi)        @punctuation.delimiter
-(CstTypeAnnotation__colon) @punctuation.delimiter
-(CstTypedName__colon)      @punctuation.delimiter
+(CstBindDecl__semi)             @punctuation.delimiter
+(CstFieldPatternBinding__colon) @punctuation.delimiter
+(CstOpenDecl__semi)             @punctuation.delimiter
+(CstTypeAnnotation__colon)      @punctuation.delimiter
+(CstTypedName__colon)           @punctuation.delimiter
 
 ; ------------------------------------------------------------------
 ; Punctuation — brackets
@@ -48,8 +52,14 @@
 
 (CstArrayExpr__lb)      @punctuation.bracket
 (CstArrayExpr__rb)      @punctuation.bracket
+(CstFieldPatterns__lb)  @punctuation.bracket
+(CstFieldPatterns__rb)  @punctuation.bracket
 (CstIfExpr__lp)         @punctuation.bracket
 (CstIfExpr__rp)         @punctuation.bracket
+(CstMatchExpr__lb)      @punctuation.bracket
+(CstMatchExpr__lp)      @punctuation.bracket
+(CstMatchExpr__rb)      @punctuation.bracket
+(CstMatchExpr__rp)      @punctuation.bracket
 (CstParenExpr__lp)      @punctuation.bracket
 (CstParenExpr__rp)      @punctuation.bracket
 (CstParenPattern__lp)   @punctuation.bracket
@@ -60,6 +70,8 @@
 (CstRecordExpr__rb)     @punctuation.bracket
 (CstRecordPattern__lb)  @punctuation.bracket
 (CstRecordPattern__rb)  @punctuation.bracket
+(CstTuplePattern__lp)   @punctuation.bracket
+(CstTuplePattern__rp)   @punctuation.bracket
 
 ; ------------------------------------------------------------------
 ; Identifiers (hand-tuned — not inferred from the grammar)
