@@ -42,7 +42,6 @@
 ; ------------------------------------------------------------------
 
 (CstAscribeExpr__colon)           @punctuation.delimiter
-(CstBindDecl__semi)               @punctuation.delimiter
 (CstBindingTypeAnnotation__colon) @punctuation.delimiter
 (CstFieldPatternBinding__colon)   @punctuation.delimiter
 (CstFunctionDef__semi)            @punctuation.delimiter
