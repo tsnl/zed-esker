@@ -98,7 +98,7 @@
 
 ((CstIdentifier_name) @function.builtin
   (#any-of? @function.builtin
-    "deref" "import" "panic" "tuple"))
+    "deref" "get" "import" "len" "panic" "tuple"))
 
 ((CstIdentifier_name) @type.builtin
   (#any-of? @type.builtin "bool" "never"))
