@@ -41,15 +41,12 @@
 ; Punctuation — delimiters
 ; ------------------------------------------------------------------
 
-(CstAscribeExpr__colon)           @punctuation.delimiter
-(CstBindingTypeAnnotation__colon) @punctuation.delimiter
-(CstFieldPatternBinding__colon)   @punctuation.delimiter
-(CstFunctionDef__semi)            @punctuation.delimiter
-(CstLetDecl__semi)                @punctuation.delimiter
-(CstOpenDecl__semi)               @punctuation.delimiter
-(CstTypeAnnotation__colon)        @punctuation.delimiter
-(CstTypedName__colon)             @punctuation.delimiter
-(CstValueDef__semi)               @punctuation.delimiter
+(CstAscribeExpr__colon)         @punctuation.delimiter
+(CstBindDecl__semi)             @punctuation.delimiter
+(CstFieldPatternBinding__colon) @punctuation.delimiter
+(CstOpenDecl__semi)             @punctuation.delimiter
+(CstTypeAnnotation__colon)      @punctuation.delimiter
+(CstTypedName__colon)           @punctuation.delimiter
 
 ; ------------------------------------------------------------------
 ; Punctuation — brackets
